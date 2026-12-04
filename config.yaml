@@ -61,6 +61,7 @@ madrugada:
     cupom: MADRUGADA12
     desconto: 12% OFF
     regra: "Relâmpago de sexta: vale no site todo até as 6h."
+    pular: ["2026-12-11"]       # sextas sem relâmpago (11/12: véspera do 12.12)
   utm_campaign: ofertas-da-madrugada
   gtm_id: GTM-N5L7P62B          # Tag Manager do gestor de tráfego (o GA4 está dentro dele)
   ga4_id: G-GTPTCQ8ER1          # só usado se não houver gtm_id

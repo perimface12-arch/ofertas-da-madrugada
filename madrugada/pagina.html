@@ -435,6 +435,8 @@ function vitrine(){
 /* Relâmpago de sexta (config: madrugada.relampago): de sexta às 21h até sábado às 6h (Brasília) o cupom da página vira o do relâmpago. */
 (function(){ const R = D.relampago; if (!R || !R.cupom) return;
   const b = new Date(Date.now() - 3 * 3600e3), dia = b.getUTCDay(), h = b.getUTCHours();
+  const sexta = new Date(b.getTime() - (dia === R.dia ? 0 : 864e5)).toISOString().slice(0, 10);   // data da sexta desta janela
+  if ((R.pular || []).includes(sexta)) return;
   if ((dia === R.dia && h >= R.inicio) || (dia === (R.dia + 1) % 7 && h < R.fim)){
     D.cupom = R.cupom; D.cupom_desconto = R.desconto || ""; D.cupom_regra = R.regra || ""; D.cupom_fim_hora = R.fim; D.abre_hora = Math.min(D.abre_hora ?? 20, R.inicio);
   } })();
