@@ -327,6 +327,7 @@ def renderizar(selecao, cfg, ga4=None, pixel=None, nova=False):
         "abre_hora": M.get("abre_hora", 20), "fecha_hora": M.get("fecha_hora", 20),
         "cupom_fim_hora": M.get("cupom_fim_hora", 6),
         "cupom": M.get("cupom") or "", "cupom_desconto": M.get("cupom_desconto") or "", "cupom_regra": M.get("cupom_regra") or "",
+        "relampago": M.get("relampago"),
         "produtos": [{k: p.get(k) for k in campos} for p in selecao],
         "beneficios": M["beneficios"],
     }
