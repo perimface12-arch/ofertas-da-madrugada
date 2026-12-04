@@ -468,17 +468,17 @@ function tic(){
   if (li.length > 1) setInterval(() => { li[i].classList.remove("on"); i = (i + 1) % li.length; li[i].classList.add("on"); }, 3000);
 })();
 
-/* ---------- sem vitrine (robô falhou): página "abre às 20h" ---------- */
+/* ---------- sem vitrine (robô falhou): nunca diz que a página "abre às 20h"; só que às 20h entram novas ofertas ---------- */
 { const marcas = [...new Set((D.produtos || []).map(p => p.marca).filter(Boolean))];
   if (marcas.length) document.querySelectorAll(".marcas").forEach(m => m.textContent = marcas.slice(0, 5).join(" · ")); }
 if (FASE0 !== "aberta"){
   const mv = `https://www.outlet360.com.br/categoria/best-sellers/?utm_source=madrugada&utm_medium=landing&utm_campaign=${encodeURIComponent(D.campanha)}`;
-  $("#sub").innerHTML = `Toda noite às <b>${H_ABRE}h</b>, 20 peças das marcas que você já usa com os melhores preços da semana.`;
-  $("#rotulo").textContent = `As ofertas desta noite abrem em`; $("#rot").textContent = `Abre às ${H_ABRE}h em`;
+  $("#sub").innerHTML = `20 peças das marcas que você já usa, com os melhores preços da semana. Às <b>${H_ABRE}h</b> entram novas ofertas.`;
+  $("#rotulo").textContent = `Novas ofertas entram em`; $("#rot").textContent = `Novas ofertas em`;
   $("#cta").href = mv; $("#cta").firstChild.textContent = "Ver os mais vendidos ";
   $("#cta svg").innerHTML = '<path d="M5 12h14M13 5l7 7-7 7"/>';
-  $("#conteudo").innerHTML = `<div class="fechado"><h2>As ofertas desta noite<br>abrem às <b>${H_ABRE}h</b></h2>
-    <p>Volte às ${H_ABRE}h para ver a seleção da noite. Enquanto isso, os mais vendidos da Outlet360 estão no site.</p>
+  $("#conteudo").innerHTML = `<div class="fechado"><h2>Estamos atualizando as ofertas.<br>Às <b>${H_ABRE}h</b> entram novas peças.</h2>
+    <p>Enquanto isso, os mais vendidos da Outlet360 seguem com preço especial no site.</p>
     <a href="${mv}">Ver os mais vendidos</a></div>`;
 } else {
   vitrine();
