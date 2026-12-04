@@ -97,7 +97,11 @@ def enriquecer(p, cfg):
     p["marca"] = marca_de(p["nome"])
     p["categoria"] = categoria_de(p["nome"])
     p["modelo"] = modelo_de(p)
-    p["n_tamanhos"] = len(p.get("disponiveis") or [])
+    disp = {str(t).strip().upper() for t in (p.get("disponiveis") or [])}
+    # Regra do Gabriel: só entra peça com a grade principal inteira (P, M e G; calça/bermuda 40, 42 e 44).
+    # Sem ela, n_tamanhos = 0 e a peça não entra (nem fica na vitrine na checagem de hora em hora).
+    grade_ok = {"P", "M", "G"} <= disp or {"40", "42", "44"} <= disp or disp <= {"U", "UN", "UNICO", "ÚNICO", "TU"}
+    p["n_tamanhos"] = len(disp) if grade_ok else 0
     p["kit"] = bool(re.search(r"\bkit\b", p["nome"], re.I))
     return p
 
