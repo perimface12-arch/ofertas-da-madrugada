@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T07:31",
+ "atualizado": "2026-12-05T17:08",
  "produtos": [
   {
    "rank": 18,
@@ -40,7 +40,7 @@
    "apelo": 1.545
   },
   {
-   "rank": 4,
+   "rank": 3,
    "slug": "camiseta-rl-pima-colored-azul-marinho",
    "link": "https://www.outlet360.com.br/produto/camiseta-rl-pima-colored-azul-marinho/",
    "nome": "Camiseta RL Pima Colored Azul Marinho ",
@@ -76,7 +76,7 @@
    "apelo": 1.52
   },
   {
-   "rank": 5,
+   "rank": 4,
    "slug": "camiseta-basica-rl-vermelha",
    "link": "https://www.outlet360.com.br/produto/camiseta-basica-rl-vermelha/",
    "nome": "Camiseta Básica RL Vermelha",
@@ -154,7 +154,7 @@
    "apelo": 1.4
   },
   {
-   "rank": 3,
+   "rank": 5,
    "slug": "camiseta-tommy-hilfiger-basica-bege",
    "link": "https://www.outlet360.com.br/produto/camiseta-tommy-hilfiger-basica-bege/",
    "nome": "Camiseta Tommy Hilfiger Básica Bege",
@@ -192,7 +192,7 @@
    "apelo": 1.335
   },
   {
-   "rank": 292,
+   "rank": 289,
    "slug": "camisa-polo-aramis-basica-cinza",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-basica-cinza/",
    "nome": "Camisa Polo Aramis Básica Cinza",
@@ -230,7 +230,7 @@
    "apelo": 0.56
   },
   {
-   "rank": 13,
+   "rank": 12,
    "slug": "camiseta-aramis-monocromatica-preta",
    "link": "https://www.outlet360.com.br/produto/camiseta-aramis-monocromatica-preta/",
    "nome": "Camiseta Aramis Monocromática Preta",
@@ -268,7 +268,7 @@
    "apelo": 1.315
   },
   {
-   "rank": 545,
+   "rank": 546,
    "slug": "camisa-polo-aramis-3-frisos-branca",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-3-frisos-branca/",
    "nome": "Camisa Polo Aramis 3 Frisos Branca",
@@ -306,7 +306,7 @@
    "apelo": 0.52
   },
   {
-   "rank": 37,
+   "rank": 36,
    "slug": "bermuda-rl-sarja-preta",
    "link": "https://www.outlet360.com.br/produto/bermuda-rl-sarja-preta/",
    "nome": "Bermuda Sarja RL Preta",
@@ -348,7 +348,7 @@
    "apelo": 1.35
   },
   {
-   "rank": 464,
+   "rank": 466,
    "slug": "camisa-polo-aramis-textura-verde",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-textura-verde/",
    "nome": "Camisa Polo Aramis Textura Verde",
@@ -384,7 +384,7 @@
    "apelo": 0.25
   },
   {
-   "rank": 46,
+   "rank": 45,
    "slug": "bermuda-sarja-tommy-hilfiger-chumbo",
    "link": "https://www.outlet360.com.br/produto/bermuda-sarja-tommy-hilfiger-chumbo/",
    "nome": "Bermuda Sarja Tommy Hilfiger Chumbo",
@@ -424,7 +424,7 @@
    "apelo": 1.325
   },
   {
-   "rank": 362,
+   "rank": 364,
    "slug": "camisa-polo-aramis-gola-friso-azul-claro",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-gola-friso-azul-claro/",
    "nome": "Camisa Polo Aramis Gola Friso Azul Claro",
@@ -462,7 +462,7 @@
    "apelo": 0.24
   },
   {
-   "rank": 53,
+   "rank": 52,
    "slug": "camiseta-aramis-basica-azul-royal",
    "link": "https://www.outlet360.com.br/produto/camiseta-aramis-basica-azul-royal/",
    "nome": "Camiseta Aramis Básica Azul Royal",
@@ -498,45 +498,7 @@
    "apelo": 1.115
   },
   {
-   "rank": 546,
-   "slug": "camisa-polo-aramis-collar-frieze-ziper-verde-sage",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-collar-frieze-ziper-verde-sage/",
-   "nome": "Camisa Polo Aramis Collar Frieze Zíper Verde Sage",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pniydkhn/2c322c10-e679-41f0-b42d-fd0fab83e1f7.jpeg",
-   "de": 343.0,
-   "por": 259.0,
-   "desconto": 24,
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "vendidos": 0,
-   "codigo": "ARAM000000584",
-   "pix": 246.05,
-   "parcelas": [
-    12,
-    21.58
-   ],
-   "marca": "Aramis",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-aramis-collar-frieze-ziper-sage",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.24
-  },
-  {
-   "rank": 60,
+   "rank": 54,
    "slug": "calca-sarja-tommy-hilfiger-azul-indigo",
    "link": "https://www.outlet360.com.br/produto/calca-sarja-tommy-hilfiger-azul-indigo/",
    "nome": "Calça Sarja Tommy Hilfiger Azul Índigo",
@@ -648,7 +610,7 @@
    "apelo": 0.24
   },
   {
-   "rank": 226,
+   "rank": 218,
    "slug": "camisa-polo-acostamento-gola-texturizada-marinho",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-acostamento-gola-texturizada-marinho/",
    "nome": "Camisa Polo Acostamento Gola Texturizada Marinho",
@@ -752,6 +714,42 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.23
+  },
+  {
+   "rank": 9999,
+   "slug": "camisa-aramis-slim-linho-manga-curta-azul-claro",
+   "link": "https://www.outlet360.com.br/produto/camisa-aramis-slim-linho-manga-curta-azul-claro/",
+   "nome": "Camisa Aramis Slim Linho Manga Curta Azul Claro",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/aehusqge/c4616638-370d-455f-ae8f-e807dd76a01a.jpeg",
+   "de": 570.0,
+   "por": 450.0,
+   "desconto": 21,
+   "disponiveis": [
+    "G",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "tamanhos": [
+    "G",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "vendidos": 0,
+   "codigo": "ARAM000000457",
+   "pix": 427.5,
+   "parcelas": [
+    12,
+    37.5
+   ],
+   "marca": "Aramis",
+   "categoria": "Camisa",
+   "modelo": "camisa-aramis-slim-linho-manga-curta",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.21
   }
  ],
  "reservas": [
@@ -764,7 +762,6 @@
   "calca-sarja-tommy-hilfiger-bege",
   "camisa-acostamento-micro-xadrez-verde-escuro",
   "camisa-polo-aramis-piquet-monocromatico-terracota",
-  "camisa-aramis-slim-linho-manga-curta-azul-claro",
   "camisa-polo-aramis-4-frisos-areia",
   "camisa-polo-aramis-textura-off-white",
   "camisa-polo-aramis-4-friso-marrom-claro",
