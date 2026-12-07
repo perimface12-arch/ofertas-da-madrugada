@@ -1,6 +1,43 @@
 {
- "atualizado": "2026-12-07T01:54",
+ "atualizado": "2026-12-07T03:39",
  "produtos": [
+  {
+   "rank": 3,
+   "slug": "camiseta-rl-pima-colored-azul-marinho",
+   "link": "https://www.outlet360.com.br/produto/camiseta-rl-pima-colored-azul-marinho/",
+   "nome": "Camiseta RL Pima Colored Azul Marinho ",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pdpzvcxk/file.jpeg",
+   "de": 409.0,
+   "por": 188.42,
+   "desconto": 54,
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "vendidos": 0,
+   "codigo": "RALP0000001101",
+   "_lista": "v",
+   "pix": 179.0,
+   "parcelas": [
+    12,
+    15.7
+   ],
+   "marca": "Ralph Lauren",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-rl-pima-colored",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.525
+  },
   {
    "rank": 21,
    "slug": "camisa-tommy-hilfiger-oxford-regular-fit-branca",
@@ -26,6 +63,7 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000213",
+   "_lista": "v",
    "pix": 236.55,
    "parcelas": [
     12,
@@ -35,42 +73,6 @@
    "categoria": "Camisa",
    "modelo": "camisa-tommy-hilfiger-oxford-regular-fit",
    "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.54
-  },
-  {
-   "rank": 3,
-   "slug": "camiseta-rl-pima-colored-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-rl-pima-colored-azul-marinho/",
-   "nome": "Camiseta RL Pima Colored Azul Marinho ",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pdpzvcxk/file.jpeg",
-   "de": 409.0,
-   "por": 188.42,
-   "desconto": 54,
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "vendidos": 0,
-   "codigo": "RALP0000001101",
-   "pix": 179.0,
-   "parcelas": [
-    12,
-    15.7
-   ],
-   "marca": "Ralph Lauren",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-rl-pima-colored",
-   "n_tamanhos": 4,
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.525
@@ -102,6 +104,7 @@
    ],
    "vendidos": 0,
    "codigo": "RALP000000383",
+   "_lista": "v",
    "pix": 182.4,
    "parcelas": [
     12,
@@ -140,6 +143,7 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH00000060",
+   "_lista": "v",
    "pix": 329.0,
    "parcelas": [
     12,
@@ -151,7 +155,7 @@
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.4
+   "apelo": 1.395
   },
   {
    "rank": 5,
@@ -178,6 +182,7 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH00000020",
+   "_lista": "v",
    "pix": 160.55,
    "parcelas": [
     12,
@@ -216,6 +221,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000520",
+   "_lista": "d",
    "pix": 217.55,
    "parcelas": [
     12,
@@ -254,6 +260,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000540",
+   "_lista": "v",
    "pix": 109.0,
    "parcelas": [
     11,
@@ -265,7 +272,7 @@
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.32
+   "apelo": 1.33
   },
   {
    "rank": 526,
@@ -292,6 +299,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000356",
+   "_lista": "d",
    "pix": 227.05,
    "parcelas": [
     12,
@@ -328,6 +336,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000649",
+   "_lista": "v",
    "pix": 113.05,
    "parcelas": [
     11,
@@ -339,7 +348,7 @@
    "n_tamanhos": 4,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.29
+   "apelo": 1.295
   },
   {
    "rank": 450,
@@ -364,6 +373,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000695",
+   "_lista": "d",
    "pix": 455.05,
    "parcelas": [
     12,
@@ -406,6 +416,7 @@
    ],
    "vendidos": 0,
    "codigo": "RALP000000435",
+   "_lista": "v",
    "pix": 196.65,
    "parcelas": [
     12,
@@ -417,7 +428,7 @@
    "n_tamanhos": 7,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.34
+   "apelo": 1.38
   },
   {
    "rank": 354,
@@ -444,6 +455,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000347",
+   "_lista": "d",
    "pix": 246.05,
    "parcelas": [
     12,
@@ -484,6 +496,7 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000380",
+   "_lista": "v",
    "pix": 236.55,
    "parcelas": [
     12,
@@ -495,7 +508,7 @@
    "n_tamanhos": 6,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.315
+   "apelo": 1.355
   },
   {
    "rank": 9999,
@@ -520,6 +533,7 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000227",
+   "_lista": "d",
    "pix": 417.05,
    "parcelas": [
     12,
@@ -560,6 +574,7 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000908",
+   "_lista": "v",
    "pix": 234.65,
    "parcelas": [
     12,
@@ -571,7 +586,7 @@
    "n_tamanhos": 6,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.26
+   "apelo": 1.29
   },
   {
    "rank": 9999,
@@ -596,6 +611,7 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000838",
+   "_lista": "d",
    "pix": 398.05,
    "parcelas": [
     12,
@@ -630,6 +646,7 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000469",
+   "_lista": "d",
    "pix": 246.05,
    "parcelas": [
     12,
@@ -666,6 +683,7 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000728",
+   "_lista": "d",
    "pix": 246.05,
    "parcelas": [
     12,
@@ -702,6 +720,7 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000672",
+   "_lista": "d",
    "pix": 445.55,
    "parcelas": [
     12,
@@ -740,6 +759,7 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000798",
+   "_lista": "d",
    "pix": 436.05,
    "parcelas": [
     12,
@@ -755,20 +775,20 @@
   }
  ],
  "reservas": [
-  "camiseta-rl-pima-colored-branca",
   "camiseta-rl-pima-colored-preta",
+  "camiseta-rl-pima-colored-branca",
   "camisa-tommy-hilfiger-classic-regular-fit-preta",
   "camiseta-aramis-basica-azul-marinho",
+  "camiseta-aramis-monocromatica-cinza",
+  "camisa-aramis-linho-manga-curta-azul",
   "calca-sarja-tommy-hilfiger-bege",
   "camisa-polo-acostamento-elastano-marrom",
-  "camisa-polo-aramis-4-frisos-areia",
+  "camisa-polo-acostamento-frisos-verde-militar",
   "camisa-calvin-klein-linho-rosa-claro",
-  "camisa-polo-aramis-4-friso-marrom-claro",
+  "camisa-polo-aramis-4-frisos-areia",
   "camisa-calvin-klein-linho-regular-cannes-branca",
   "camisa-polo-aramis-textura-azul-marinho",
-  "camisa-polo-aramis-textura-off-white",
-  "camisa-polo-aramis-azul-marinho-friso-cinza",
-  "camisa-aramis-slim-linho-manga-curta-azul-claro",
-  "camisa-aramis-linho-manga-curta-azul"
+  "calca-ellus-cargo-classic-chumbo",
+  "camisa-polo-aramis-azul-marinho-friso-cinza"
  ]
 }
