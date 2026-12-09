@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T06:55",
+ "atualizado": "2026-12-09T07:41",
  "produtos": [
   {
    "rank": 2,
@@ -24,7 +24,6 @@
    ],
    "vendidos": 0,
    "codigo": "RALP0000001101",
-   "_lista": "v",
    "pix": 179.0,
    "parcelas": [
     12,
@@ -63,7 +62,6 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000213",
-   "_lista": "v",
    "pix": 236.55,
    "parcelas": [
     12,
@@ -102,7 +100,6 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000380",
-   "_lista": "v",
    "pix": 236.55,
    "parcelas": [
     12,
@@ -141,7 +138,6 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH00000060",
-   "_lista": "v",
    "pix": 329.0,
    "parcelas": [
     12,
@@ -180,7 +176,6 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH00000020",
-   "_lista": "v",
    "pix": 160.55,
    "parcelas": [
     12,
@@ -219,7 +214,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000520",
-   "_lista": "d",
    "pix": 217.55,
    "parcelas": [
     12,
@@ -258,7 +252,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000540",
-   "_lista": "v",
    "pix": 109.0,
    "parcelas": [
     11,
@@ -297,7 +290,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000356",
-   "_lista": "d",
    "pix": 227.05,
    "parcelas": [
     12,
@@ -334,7 +326,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000649",
-   "_lista": "v",
    "pix": 113.05,
    "parcelas": [
     11,
@@ -373,7 +364,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000347",
-   "_lista": "d",
    "pix": 246.05,
    "parcelas": [
     12,
@@ -414,7 +404,6 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000908",
-   "_lista": "v",
    "pix": 234.65,
    "parcelas": [
     12,
@@ -451,7 +440,6 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000227",
-   "_lista": "d",
    "pix": 417.05,
    "parcelas": [
     12,
@@ -494,7 +482,6 @@
    ],
    "vendidos": 0,
    "codigo": "RALP00000060",
-   "_lista": "v",
    "pix": 274.55,
    "parcelas": [
     12,
@@ -531,7 +518,6 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000838",
-   "_lista": "d",
    "pix": 398.05,
    "parcelas": [
     12,
@@ -568,7 +554,6 @@
    ],
    "vendidos": 0,
    "codigo": "VOLD000000747",
-   "_lista": "v",
    "pix": 142.41,
    "parcelas": [
     12,
@@ -603,7 +588,6 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000469",
-   "_lista": "d",
    "pix": 246.05,
    "parcelas": [
     12,
@@ -640,7 +624,6 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000728",
-   "_lista": "d",
    "pix": 246.05,
    "parcelas": [
     12,
@@ -677,7 +660,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000672",
-   "_lista": "d",
    "pix": 445.55,
    "parcelas": [
     12,
@@ -716,7 +698,6 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000798",
-   "_lista": "d",
    "pix": 436.05,
    "parcelas": [
     12,
@@ -753,7 +734,6 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000670",
-   "_lista": "d",
    "pix": 217.55,
    "parcelas": [
     12,
