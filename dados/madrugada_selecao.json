@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T11:06",
+ "atualizado": "2026-12-10T01:47",
  "produtos": [
   {
    "rank": 2,
@@ -74,44 +74,6 @@
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.505
-  },
-  {
-   "rank": 33,
-   "slug": "bermuda-sarja-tommy-hilfiger-chumbo",
-   "link": "https://www.outlet360.com.br/produto/bermuda-sarja-tommy-hilfiger-chumbo/",
-   "nome": "Bermuda Sarja Tommy Hilfiger Chumbo",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mlgzdzws/af7de395-f39c-4132-9b71-3aacd4300ef1.jpeg",
-   "de": 545.0,
-   "por": 249.0,
-   "desconto": 54,
-   "disponiveis": [
-    "38",
-    "40",
-    "42",
-    "44",
-    "48"
-   ],
-   "tamanhos": [
-    "38",
-    "40",
-    "42",
-    "44",
-    "48"
-   ],
-   "vendidos": 0,
-   "codigo": "TOMH000000380",
-   "pix": 236.55,
-   "parcelas": [
-    12,
-    20.75
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Bermuda",
-   "modelo": "bermuda-sarja-tommy-hilfiger",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.375
   },
   {
    "rank": 19,
@@ -746,6 +708,42 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.22
+  },
+  {
+   "rank": 9999,
+   "slug": "calca-ellus-cargo-classic-chumbo",
+   "link": "https://www.outlet360.com.br/produto/calca-ellus-cargo-classic-chumbo/",
+   "nome": "Calça Ellus Cargo Classic Chumbo ",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/bxhgfpsm/7760ab6c-0c9c-49e3-b003-947a1a267e4d.jpeg",
+   "de": 653.0,
+   "por": 519.0,
+   "desconto": 21,
+   "disponiveis": [
+    "40",
+    "42",
+    "44",
+    "46"
+   ],
+   "tamanhos": [
+    "40",
+    "42",
+    "44",
+    "46"
+   ],
+   "vendidos": 0,
+   "codigo": "ELLU000000501",
+   "pix": 493.05,
+   "parcelas": [
+    12,
+    43.25
+   ],
+   "marca": "Ellus",
+   "categoria": "Calça",
+   "modelo": "calca-ellus-cargo-classic",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.21
   }
  ],
  "reservas": [
@@ -758,7 +756,6 @@
   "camiseta-aramis-monocromatica-cinza",
   "camisa-calvin-klein-linho-regular-cannes-branca",
   "camisa-polo-acostamento-frisos-verde-militar",
-  "calca-ellus-cargo-classic-chumbo",
   "camisa-aramis-xadrez-medio-verde-escuro",
   "camisa-forum-relax-basica-branca",
   "camisa-polo-acostamento-cinza",
