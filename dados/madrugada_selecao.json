@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:04",
+ "atualizado": "2026-12-11T14:56",
  "produtos": [
   {
    "rank": 3,
@@ -164,14 +164,12 @@
     "P",
     "M",
     "G",
-    "GG",
     "XXL"
    ],
    "tamanhos": [
     "P",
     "M",
     "G",
-    "GG",
     "XXL"
    ],
    "vendidos": 0,
@@ -184,7 +182,7 @@
    "marca": "Aramis",
    "categoria": "Camiseta",
    "modelo": "camiseta-aramis-monocromatica",
-   "n_tamanhos": 5,
+   "n_tamanhos": 4,
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.335
