@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T04:26",
+ "atualizado": "2026-12-11T12:04",
  "produtos": [
   {
    "rank": 3,
@@ -264,7 +264,7 @@
    "apelo": 1.29
   },
   {
-   "rank": 373,
+   "rank": 374,
    "slug": "camisa-polo-aramis-gola-friso-azul-claro",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-gola-friso-azul-claro/",
    "nome": "Camisa Polo Aramis Gola Friso Azul Claro",
@@ -492,40 +492,6 @@
    "apelo": 0.91
   },
   {
-   "rank": 406,
-   "slug": "camisa-polo-acostamento-gola-texturizada-marinho",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-acostamento-gola-texturizada-marinho/",
-   "nome": "Camisa Polo Acostamento Gola Texturizada Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/kxqicsmf/4c784ea1-16e6-41ae-bf8a-db5c22800123.jpeg",
-   "de": 336.0,
-   "por": 259.0,
-   "desconto": 23,
-   "disponiveis": [
-    "P",
-    "M",
-    "G"
-   ],
-   "tamanhos": [
-    "P",
-    "M",
-    "G"
-   ],
-   "vendidos": 0,
-   "codigo": "ACOS000000469",
-   "pix": 246.05,
-   "parcelas": [
-    12,
-    21.58
-   ],
-   "marca": "Acostamento",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-acostamento-gola-texturizada",
-   "n_tamanhos": 3,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.23
-  },
-  {
    "rank": 9999,
    "slug": "camisa-polo-acostamento-preta-frito-triplo",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-acostamento-preta-frito-triplo/",
@@ -537,14 +503,12 @@
    "disponiveis": [
     "P",
     "M",
-    "G",
-    "GG"
+    "G"
    ],
    "tamanhos": [
     "P",
     "M",
-    "G",
-    "GG"
+    "G"
    ],
    "vendidos": 0,
    "codigo": "ACOS000000728",
@@ -556,7 +520,7 @@
    "marca": "Acostamento",
    "categoria": "Polo",
    "modelo": "camisa-polo-acostamento-frito-triplo",
-   "n_tamanhos": 4,
+   "n_tamanhos": 3,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.23
@@ -744,6 +708,42 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.21
+  },
+  {
+   "rank": 529,
+   "slug": "camisa-polo-acostamento-frisos-verde-militar",
+   "link": "https://www.outlet360.com.br/produto/camisa-polo-acostamento-frisos-verde-militar/",
+   "nome": "Camisa Polo Acostamento Frisos Verde Militar",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/uvubgkui/cf2f0aae-7b61-4dd4-8840-4ec44b228752.jpeg",
+   "de": 288.0,
+   "por": 229.0,
+   "desconto": 20,
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "vendidos": 0,
+   "codigo": "ACOS000000475",
+   "pix": 217.55,
+   "parcelas": [
+    12,
+    19.08
+   ],
+   "marca": "Acostamento",
+   "categoria": "Polo",
+   "modelo": "camisa-polo-acostamento-frisos",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 0.2
   }
  ],
  "reservas": [
@@ -754,7 +754,6 @@
   "camisa-calvin-klein-linho-rosa-claro",
   "camiseta-aramis-monocromatica-cinza",
   "camisa-calvin-klein-linho-regular-cannes-branca",
-  "camisa-polo-acostamento-frisos-verde-militar",
   "camisa-aramis-xadrez-medio-verde-escuro",
   "camisa-forum-relax-basica-branca",
   "camisa-polo-acostamento-cinza",
