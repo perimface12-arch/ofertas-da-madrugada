@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:56",
+ "atualizado": "2026-12-12T04:11",
  "produtos": [
   {
    "rank": 3,
@@ -8,8 +8,8 @@
    "nome": "Camiseta RL Pima Colored Azul Marinho ",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pdpzvcxk/file.jpeg",
    "de": 409.0,
-   "por": 188.42,
-   "desconto": 54,
+   "por": 409.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -24,10 +24,10 @@
    ],
    "vendidos": 0,
    "codigo": "RALP0000001101",
-   "pix": 179.0,
+   "pix": 388.55,
    "parcelas": [
     12,
-    15.7
+    34.08
    ],
    "marca": "Ralph Lauren",
    "categoria": "Camiseta",
@@ -38,14 +38,14 @@
    "apelo": 1.53
   },
   {
-   "rank": 31,
+   "rank": 26,
    "slug": "camisa-tommy-hilfiger-oxford-regular-fit-branca",
    "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-oxford-regular-fit-branca/",
    "nome": "Camisa Tommy Hilfiger Oxford Regular Fit Branca",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/jycvbxps/file.jpeg",
    "de": 675.0,
-   "por": 249.0,
-   "desconto": 63,
+   "por": 675.0,
+   "desconto": 0,
    "disponiveis": [
     "XXL",
     "GG",
@@ -62,10 +62,10 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000213",
-   "pix": 236.55,
+   "pix": 641.25,
    "parcelas": [
     12,
-    20.75
+    56.25
    ],
    "marca": "Tommy Hilfiger",
    "categoria": "Camisa",
@@ -82,8 +82,8 @@
    "nome": "Camiseta Tommy Hilfiger Básica Bege",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hpewmnsw/file.jpeg",
    "de": 260.0,
-   "por": 169.0,
-   "desconto": 35,
+   "por": 260.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -100,10 +100,10 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH00000020",
-   "pix": 160.55,
+   "pix": 247.0,
    "parcelas": [
     12,
-    14.08
+    21.67
    ],
    "marca": "Tommy Hilfiger",
    "categoria": "Camiseta",
@@ -114,14 +114,14 @@
    "apelo": 1.325
   },
   {
-   "rank": 441,
+   "rank": 429,
    "slug": "camisa-polo-aramis-basica-cinza",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-basica-cinza/",
    "nome": "Camisa Polo Aramis Básica Cinza",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/zuqzcqiz/b4297a18-3308-4758-8887-289d5307d514.jpeg",
    "de": 526.0,
-   "por": 229.0,
-   "desconto": 56,
+   "por": 526.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -138,10 +138,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000520",
-   "pix": 217.55,
+   "pix": 499.7,
    "parcelas": [
     12,
-    19.08
+    43.83
    ],
    "marca": "Aramis",
    "categoria": "Polo",
@@ -152,14 +152,14 @@
    "apelo": 0.56
   },
   {
-   "rank": 11,
+   "rank": 10,
    "slug": "camiseta-aramis-monocromatica-preta",
    "link": "https://www.outlet360.com.br/produto/camiseta-aramis-monocromatica-preta/",
    "nome": "Camiseta Aramis Monocromática Preta",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/lzvurerm/file.jpeg",
    "de": 184.0,
-   "por": 114.74,
-   "desconto": 38,
+   "por": 184.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -174,10 +174,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000540",
-   "pix": 109.0,
+   "pix": 174.8,
    "parcelas": [
-    11,
-    10.43
+    12,
+    15.33
    ],
    "marca": "Aramis",
    "categoria": "Camiseta",
@@ -188,14 +188,14 @@
    "apelo": 1.335
   },
   {
-   "rank": 513,
+   "rank": 497,
    "slug": "camisa-polo-aramis-3-frisos-branca",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-3-frisos-branca/",
    "nome": "Camisa Polo Aramis 3 Frisos Branca",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/fwpvsqbj/2fa228e5-cdc2-4681-8d18-dc0c47a0e31f.jpeg",
    "de": 502.0,
-   "por": 239.0,
-   "desconto": 52,
+   "por": 502.0,
+   "desconto": 0,
    "disponiveis": [
     "G",
     "GG",
@@ -212,10 +212,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000356",
-   "pix": 227.05,
+   "pix": 476.9,
    "parcelas": [
     12,
-    19.92
+    41.83
    ],
    "marca": "Aramis",
    "categoria": "Polo",
@@ -226,14 +226,14 @@
    "apelo": 0.52
   },
   {
-   "rank": 24,
+   "rank": 23,
    "slug": "camiseta-aramis-basica-verde-militar",
    "link": "https://www.outlet360.com.br/produto/camiseta-aramis-basica-verde-militar/",
    "nome": "Camiseta Aramis Básica Verde Militar ",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/rfrxtcyk/file.jpeg",
    "de": 189.0,
-   "por": 119.0,
-   "desconto": 37,
+   "por": 189.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -248,10 +248,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000649",
-   "pix": 113.05,
+   "pix": 179.55,
    "parcelas": [
-    11,
-    10.82
+    12,
+    15.75
    ],
    "marca": "Aramis",
    "categoria": "Camiseta",
@@ -262,14 +262,14 @@
    "apelo": 1.29
   },
   {
-   "rank": 374,
+   "rank": 360,
    "slug": "camisa-polo-aramis-gola-friso-azul-claro",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-gola-friso-azul-claro/",
    "nome": "Camisa Polo Aramis Gola Friso Azul Claro",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/flwkxkhl/79167483-e38c-4911-a290-7e1ec443e95c.jpeg",
    "de": 343.0,
-   "por": 259.0,
-   "desconto": 24,
+   "por": 343.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -286,10 +286,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000347",
-   "pix": 246.05,
+   "pix": 325.85,
    "parcelas": [
     12,
-    21.58
+    28.58
    ],
    "marca": "Aramis",
    "categoria": "Polo",
@@ -300,14 +300,14 @@
    "apelo": 0.24
   },
   {
-   "rank": 49,
+   "rank": 44,
    "slug": "calca-sarja-tommy-hilfiger-azul-indigo",
    "link": "https://www.outlet360.com.br/produto/calca-sarja-tommy-hilfiger-azul-indigo/",
    "nome": "Calça Sarja Tommy Hilfiger Azul Índigo",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ztdllhta/bc5cc534-97bf-4746-b8db-1f4ee6a5e015.jpeg",
    "de": 520.0,
-   "por": 247.0,
-   "desconto": 53,
+   "por": 520.0,
+   "desconto": 0,
    "disponiveis": [
     "38",
     "40",
@@ -326,10 +326,10 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000908",
-   "pix": 234.65,
+   "pix": 494.0,
    "parcelas": [
     12,
-    20.58
+    43.33
    ],
    "marca": "Tommy Hilfiger",
    "categoria": "Calça",
@@ -346,8 +346,8 @@
    "nome": "Camisa Linho Acostamento Rosa Claro",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ocmbgwab/45a4dc81-6a7c-4d53-88e6-e3f3ab31a59d.jpeg",
    "de": 576.0,
-   "por": 439.0,
-   "desconto": 24,
+   "por": 576.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -362,10 +362,10 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000227",
-   "pix": 417.05,
+   "pix": 547.2,
    "parcelas": [
     12,
-    36.58
+    48.0
    ],
    "marca": "Acostamento",
    "categoria": "Camisa",
@@ -376,16 +376,15 @@
    "apelo": 0.24
   },
   {
-   "rank": 65,
+   "rank": 56,
    "slug": "calca-sarja-rl-chumbo",
    "link": "https://www.outlet360.com.br/produto/calca-sarja-rl-chumbo/",
    "nome": "Calça Sarja Slim RL Chumbo",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mnjawghl/calca-sarja-rl-chumbo-1.jpg",
    "de": 470.0,
-   "por": 289.0,
-   "desconto": 39,
+   "por": 470.0,
+   "desconto": 0,
    "disponiveis": [
-    "38",
     "40",
     "42",
     "44",
@@ -394,7 +393,6 @@
     "50"
    ],
    "tamanhos": [
-    "38",
     "40",
     "42",
     "44",
@@ -404,15 +402,15 @@
    ],
    "vendidos": 0,
    "codigo": "RALP00000060",
-   "pix": 274.55,
+   "pix": 446.5,
    "parcelas": [
     12,
-    24.08
+    39.17
    ],
    "marca": "Ralph Lauren",
    "categoria": "Calça",
    "modelo": "calca-sarja-slim-rl",
-   "n_tamanhos": 7,
+   "n_tamanhos": 6,
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.15
@@ -424,8 +422,8 @@
    "nome": "Calça Moletom Acostamento Verde Escuro",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ummftrgo/c132fcba-376a-45f1-815c-b54d566ffe08.jpeg",
    "de": 552.0,
-   "por": 419.0,
-   "desconto": 24,
+   "por": 552.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -440,10 +438,10 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000838",
-   "pix": 398.05,
+   "pix": 524.4,
    "parcelas": [
     12,
-    34.92
+    46.0
    ],
    "marca": "Acostamento",
    "categoria": "Calça",
@@ -454,14 +452,14 @@
    "apelo": 0.24
   },
   {
-   "rank": 58,
+   "rank": 53,
    "slug": "camiseta-versatiold-flow-preta",
    "link": "https://www.outlet360.com.br/produto/camiseta-versatiold-flow-preta/",
    "nome": "Camiseta Versatiold Flow Preta",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/okkbtqmi/file.jpeg",
    "de": 180.0,
-   "por": 149.9,
-   "desconto": 17,
+   "por": 180.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -476,10 +474,10 @@
    ],
    "vendidos": 0,
    "codigo": "VOLD000000747",
-   "pix": 142.41,
+   "pix": 171.0,
    "parcelas": [
     12,
-    12.49
+    15.0
    ],
    "marca": "",
    "categoria": "Camiseta",
@@ -496,8 +494,8 @@
    "nome": "Camisa Polo Acostamento Preta Frito Triplo",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/baocuurd/d34d25db-72f0-4e59-b9ca-d03453067421.jpeg",
    "de": 336.0,
-   "por": 259.0,
-   "desconto": 23,
+   "por": 336.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -510,10 +508,10 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000728",
-   "pix": 246.05,
+   "pix": 319.2,
    "parcelas": [
     12,
-    21.58
+    28.0
    ],
    "marca": "Acostamento",
    "categoria": "Polo",
@@ -530,8 +528,8 @@
    "nome": "Camisa Aramis Linho Manga Curta Branco",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/oajeyyht/file.jpeg",
    "de": 612.0,
-   "por": 469.0,
-   "desconto": 23,
+   "por": 612.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -546,10 +544,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000672",
-   "pix": 445.55,
+   "pix": 581.4,
    "parcelas": [
     12,
-    39.08
+    51.0
    ],
    "marca": "Aramis",
    "categoria": "Camisa",
@@ -566,8 +564,8 @@
    "nome": "Camisa Acostamento Micro-xadrez Verde Escuro",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/wuoipcky/file.jpeg",
    "de": 599.0,
-   "por": 459.0,
-   "desconto": 23,
+   "por": 599.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -584,10 +582,10 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000798",
-   "pix": 436.05,
+   "pix": 569.05,
    "parcelas": [
     12,
-    38.25
+    49.92
    ],
    "marca": "Acostamento",
    "categoria": "Camisa",
@@ -604,8 +602,8 @@
    "nome": "Calça Ellus Cargo Classic Chumbo ",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/bxhgfpsm/7760ab6c-0c9c-49e3-b003-947a1a267e4d.jpeg",
    "de": 653.0,
-   "por": 519.0,
-   "desconto": 21,
+   "por": 653.0,
+   "desconto": 0,
    "disponiveis": [
     "40",
     "42",
@@ -620,10 +618,10 @@
    ],
    "vendidos": 0,
    "codigo": "ELLU000000501",
-   "pix": 493.05,
+   "pix": 620.35,
    "parcelas": [
     12,
-    43.25
+    54.42
    ],
    "marca": "Ellus",
    "categoria": "Calça",
@@ -634,14 +632,14 @@
    "apelo": 0.21
   },
   {
-   "rank": 62,
+   "rank": 55,
    "slug": "camisa-tommy-hilfiger-classic-regular-fit-preta",
    "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-classic-regular-fit-preta/",
    "nome": "Camisa Tommy Hilfiger Classic Regular Fit Preta",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hqoakdmk/file.jpeg",
    "de": 626.0,
-   "por": 346.32,
-   "desconto": 45,
+   "por": 626.0,
+   "desconto": 0,
    "disponiveis": [
     "XXL",
     "GG",
@@ -658,10 +656,10 @@
    ],
    "vendidos": 0,
    "codigo": "TOMH000000219",
-   "pix": 329.0,
+   "pix": 594.7,
    "parcelas": [
     12,
-    28.86
+    52.17
    ],
    "marca": "Tommy Hilfiger",
    "categoria": "Camisa",
@@ -678,8 +676,8 @@
    "nome": "Camisa Aramis Slim Linho Manga Curta Azul Claro",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/aehusqge/c4616638-370d-455f-ae8f-e807dd76a01a.jpeg",
    "de": 570.0,
-   "por": 450.0,
-   "desconto": 21,
+   "por": 570.0,
+   "desconto": 0,
    "disponiveis": [
     "G",
     "M",
@@ -694,10 +692,10 @@
    ],
    "vendidos": 0,
    "codigo": "ARAM000000457",
-   "pix": 427.5,
+   "pix": 541.5,
    "parcelas": [
     12,
-    37.5
+    47.5
    ],
    "marca": "Aramis",
    "categoria": "Camisa",
@@ -708,14 +706,14 @@
    "apelo": 0.21
   },
   {
-   "rank": 529,
+   "rank": 511,
    "slug": "camisa-polo-acostamento-frisos-verde-militar",
    "link": "https://www.outlet360.com.br/produto/camisa-polo-acostamento-frisos-verde-militar/",
    "nome": "Camisa Polo Acostamento Frisos Verde Militar",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/uvubgkui/cf2f0aae-7b61-4dd4-8840-4ec44b228752.jpeg",
    "de": 288.0,
-   "por": 229.0,
-   "desconto": 20,
+   "por": 288.0,
+   "desconto": 0,
    "disponiveis": [
     "P",
     "M",
@@ -730,10 +728,10 @@
    ],
    "vendidos": 0,
    "codigo": "ACOS000000475",
-   "pix": 217.55,
+   "pix": 273.6,
    "parcelas": [
     12,
-    19.08
+    24.0
    ],
    "marca": "Acostamento",
    "categoria": "Polo",
