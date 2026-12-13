@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T09:50",
+ "atualizado": "2026-12-13T09:58",
  "produtos": [
   {
    "rank": 75,
@@ -26,7 +26,6 @@
    ],
    "vendidos": 0,
    "codigo": "JOHN000000391",
-   "_lista": "v",
    "pix": 166.25,
    "parcelas": [
     12,
