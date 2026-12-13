@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-13T02:49",
+ "atualizado": "2026-12-13T09:50",
  "produtos": [
   {
-   "rank": 81,
+   "rank": 75,
    "slug": "camiseta-john-john-pure-slim-off-white",
    "link": "https://www.outlet360.com.br/produto/camiseta-john-john-pure-slim-off-white/",
    "nome": "Camiseta John John Pure Slim Off White",
@@ -26,6 +26,7 @@
    ],
    "vendidos": 0,
    "codigo": "JOHN000000391",
+   "_lista": "v",
    "pix": 166.25,
    "parcelas": [
     12,
@@ -37,7 +38,7 @@
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 0.815
+   "apelo": 0.845
   }
  ],
  "reservas": []
