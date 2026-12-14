@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-14T02:27",
+ "atualizado": "2026-12-14T10:18",
  "produtos": [
   {
-   "rank": 75,
+   "rank": 66,
    "slug": "camiseta-john-john-pure-slim-off-white",
    "link": "https://www.outlet360.com.br/produto/camiseta-john-john-pure-slim-off-white/",
    "nome": "Camiseta John John Pure Slim Off White",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/uhsvsybc/file.jpeg",
-   "de": 225.0,
+   "de": 255.0,
    "por": 175.0,
-   "desconto": 22,
+   "desconto": 31,
    "disponiveis": [
     "G",
     "GG",
@@ -26,6 +26,7 @@
    ],
    "vendidos": 0,
    "codigo": "JOHN000000391",
+   "_lista": "v",
    "pix": 166.25,
    "parcelas": [
     12,
@@ -37,7 +38,46 @@
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 0.845
+   "apelo": 0.98
+  },
+  {
+   "rank": 108,
+   "slug": "calca-rl-linho-branco",
+   "link": "https://www.outlet360.com.br/produto/calca-rl-linho-branco/",
+   "nome": "Calça RL Linho Branco ",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/rmvgatkc/a79dec99-7993-4ef8-a187-36cd9224339e.jpeg",
+   "de": 520.0,
+   "por": 392.0,
+   "desconto": 25,
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "vendidos": 0,
+   "codigo": "RALP0000001320",
+   "_lista": "v",
+   "pix": 372.4,
+   "parcelas": [
+    12,
+    32.67
+   ],
+   "marca": "Ralph Lauren",
+   "categoria": "Calça",
+   "modelo": "calca-rl-linho",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 0.71
   }
  ],
  "reservas": []
