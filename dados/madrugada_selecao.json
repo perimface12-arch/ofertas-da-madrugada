@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:18",
+ "atualizado": "2026-12-14T10:39",
  "produtos": [
   {
    "rank": 66,
@@ -26,7 +26,6 @@
    ],
    "vendidos": 0,
    "codigo": "JOHN000000391",
-   "_lista": "v",
    "pix": 166.25,
    "parcelas": [
     12,
@@ -65,7 +64,6 @@
    ],
    "vendidos": 0,
    "codigo": "RALP0000001320",
-   "_lista": "v",
    "pix": 372.4,
    "parcelas": [
     12,
