@@ -133,11 +133,11 @@ def selecionar(produtos, cfg, hist, evitar=frozenset()):
         por_marca[p["marca"] or "?"] = por_marca.get(p["marca"] or "?", 0) + 1
         por_cat[p["categoria"]] = por_cat.get(p["categoria"], 0) + 1
 
-    # 1) mais vendidos (ordem do ranking do site)
+    # 1) mais vendidos: só quem tem gira REAL no GA4 (rank < 9999); nunca rotula "mais vendido" sem venda
     for p in sorted(produtos, key=lambda x: x["rank"]):
         if sum(1 for x in escolhidos if x["origem"] == "mais_vendido") >= M["qtd_mais_vendidos"]:
             break
-        if ok(p, M["desconto_minimo_mais_vendidos"]) and cabe(p):
+        if p["rank"] < 9999 and ok(p, M["desconto_minimo_mais_vendidos"]) and cabe(p):
             entra(p, "mais_vendido")
     # 2) maior desconto
     ja = {p["slug"] for p in escolhidos}
@@ -202,23 +202,40 @@ def atualizar(selecao, produtos, cfg, hist, log=print):
 
 
 
-# ------------------------------------------------------------------ fonte: ranking "Mais vendidos" do próprio site (De/Por/grade)
+# ------------------------------------------------------------------ fonte: API Shoppub (De/Por/grade) + GA4 Windsor (mais vendidos)
 def produtos_do_site(cfg, log=print, so_slugs=None):
-    """Candidatos com De, Por e grade, lidos do ranking 'Mais vendidos' do próprio site.
+    """Candidatos com De, Por e grade, lidos da API da Shoppub (fonte confiável, sem Cloudflare).
 
-    Fonte ÚNICA (sem Tiny, sem Windsor): o ranking do site já traz, por peça, o preço De
-    riscado, o Por e os tamanhos com estoque. A ordem do ranking (compras_desc) já é a de
-    mais vendidos; o maior desconto sai da mesma lista ordenada por % OFF, na seleção.
-    so_slugs = reconferir só esses (atualização de hora em hora).
+    Preço De/Por e estoque por tamanho vêm da Shoppub; a gira ('mais vendidos') vem do GA4
+    (Windsor), mapeada por ID do site. Sem Tiny. so_slugs = reconferir só esses (hora em hora).
     """
-    from robo import catalogo as Cat
-    ranking = Cat.ler_ranking(cfg, log, via_leitor=True)
-    if not ranking:
-        log("⚠️ Ranking do site indisponível nesta leitura (segue a última vitrine conferida).")
+    from robo import shoppub as Shop
+    prods = Shop.catalogo(log)
+    if not prods:
+        log("⚠️ Catálogo da Shoppub indisponível nesta leitura (segue a última vitrine conferida).")
         return [], {}, {}
+
+    # ranking de gira do GA4: mapeia item_id do GA4 -> produto (por id do site ou sku)
+    vendas = Shop.best_sellers(15, log)
+    rank_venda = {}
+    if vendas:
+        chave = {}
+        for p in prods:
+            for k in (p.get("id"), p.get("sku")):
+                if k is not None:
+                    chave[str(k)] = p["slug"]
+        ordenados = sorted(((s, q) for iid, q in vendas.items() if (s := chave.get(str(iid)))),
+                           key=lambda x: -x[1])
+        for s, q in ordenados:
+            if s not in rank_venda:
+                rank_venda[s] = (len(rank_venda) + 1, q)
+        for p in prods:
+            if p["slug"] in rank_venda:
+                p["rank"] = rank_venda[p["slug"]][0]
+
     alvo = set(so_slugs) if so_slugs else None
     out = []
-    for p in ranking:
+    for p in prods:
         if alvo is not None and p["slug"] not in alvo:
             continue
         if re.search(r"\bkit\b", p.get("nome", ""), re.I):
@@ -227,9 +244,10 @@ def produtos_do_site(cfg, log=print, so_slugs=None):
                 and p.get("imagem") and p.get("disponiveis")):
             continue
         out.append(p)
-    log(f"Ranking do site: {len(out)} candidatos com De/Por e grade"
-        + (f" (reconferindo {len(alvo)})" if alvo is not None else ""))
-    return out, {}, {}
+    log(f"Shoppub: {len(out)} candidatos com De/Por e grade"
+        + (f" · {len(rank_venda)} com gira no GA4" if rank_venda else "")
+        + (f" · reconferindo {len(alvo)}" if alvo is not None else ""))
+    return out, {}, rank_venda
 
 # ------------------------------------------------------------------ página
 def ids_rastreamento(cfg):
@@ -386,7 +404,7 @@ def main():
             publicar_pasta(html, cfg)
             print(f"Página gerada (vitrine anterior): {SAIDA / 'index.html'}")
             return
-        print(f"Conferidos no site: {len(produtos)} produtos (De, Por e grade do ranking do site)")
+        print(f"Conferidos na Shoppub: {len(produtos)} produtos (De, Por e grade da API) · mais vendidos pelo GA4")
         ga4, pixel = ids_rastreamento(cfg)
         print(f"Rastreamento: GTM={cfg['madrugada'].get('gtm_id') or '—'} · GA4 direto={'—' if cfg['madrugada'].get('gtm_id') else (ga4 or '—')} · Pixel Meta={pixel or '—'}")
         if a.modo == "atualizar" and anterior:

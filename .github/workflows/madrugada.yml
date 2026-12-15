@@ -62,9 +62,10 @@ jobs:
           fi
       - name: Selecionar produtos e gerar a página
         env:
-          SITE_TOKEN: ${{ secrets.SITE_TOKEN }}
-          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
+          SHOPPUB_TOKEN: ${{ secrets.SHOPPUB_TOKEN }}
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
         run: |
+          if [ -z "$SHOPPUB_TOKEN" ]; then echo "::error::Falta o secret SHOPPUB_TOKEN"; exit 1; fi
           python -m madrugada.gerar --modo "${{ steps.modo.outputs.modo }}"
       - name: Guardar seleção e página (commit em docs/)
         run: |
