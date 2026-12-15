@@ -136,11 +136,9 @@ def _ativo(row):
     return v is None or v in (True, 1, "true", "True", "1", "sim", "S")
 
 
-def catalogo(log=print):
-    """Produtos (pais) com De, Por, imagem, link, grade e estoque por tamanho."""
-    rows = _rows(log)
+def _montar(rows, log, amostra=False):
+    """Monta produtos (pais) com De, Por, imagem, link e grade a partir dos registros crus."""
     base = BASE.rsplit("/api/", 1)[0]  # https://www.outlet360.com.br
-
     pais, filhos = {}, []
     for r in rows:
         parent = r.get("parent") or r.get("parent_sku") or r.get("produto_pai") or r.get("pai")
@@ -152,26 +150,23 @@ def catalogo(log=print):
             if r.get("sku"):
                 pais[str(r["sku"])] = r
 
-    # agrupa variações por pai
     grupos = {}
     for parent, f in filhos:
         grupos.setdefault(str(parent), []).append(f)
 
-    # descoberta única: 1 pai COM variações (imagens cruas) + 1 variação crua, para conferir os campos
-    for pai0 in pais.values():
-        v0 = grupos.get(str(pai0.get("id")), []) or grupos.get(str(pai0.get("sku")), [])
-        if v0:
-            log("🔎 PAI com variações — imagens=" + json.dumps(pai0.get("imagens"), ensure_ascii=False)[:500])
-            log("🔎 VARIAÇÃO crua — " + json.dumps(
-                {k: v0[0].get(k) for k in ("sku", "parent", "parent_sku", "preco_de", "preco_por", "estoque", "atributos")},
-                ensure_ascii=False)[:500])
-            break
+    if amostra:  # descoberta única: confere os campos reais de 1 pai+variação
+        for pai0 in pais.values():
+            v0 = grupos.get(str(pai0.get("id")), []) or grupos.get(str(pai0.get("sku")), [])
+            if v0:
+                log("🔎 PAI com variações — imagens=" + json.dumps(pai0.get("imagens"), ensure_ascii=False)[:500])
+                log("🔎 VARIAÇÃO crua — " + json.dumps(
+                    {k: v0[0].get(k) for k in ("sku", "parent", "parent_sku", "preco_de", "preco_por", "estoque", "atributos")},
+                    ensure_ascii=False)[:500])
+                break
 
     prods = []
-    sem_pai = 0
-    for chave, pai in list(pais.items()):
-        # evita processar o mesmo pai duas vezes (indexado por id e por sku)
-        if pai.get("_visto"):
+    for pai in pais.values():
+        if pai.get("_visto"):  # indexado por id e por sku: processa uma vez só
             continue
         pai["_visto"] = True
         vars_ = grupos.get(str(pai.get("id")), []) or grupos.get(str(pai.get("sku")), [])
@@ -192,37 +187,64 @@ def catalogo(log=print):
             est = _num(v.get("estoque"))
             if est and est > 0:
                 disponiveis.append(t)
-        if not vars_:  # produto sem variação (tamanho único)
+        if not vars_:
             est = _num(pai.get("estoque"))
             if est and est > 0:
                 tamanhos = disponiveis = ["U"]
 
         slug = pai.get("slug") or (pai.get("link") or "").rstrip("/").split("/")[-1]
         if not slug:
-            sem_pai += 1
             continue
         link = pai.get("link") or f"{base}/produto/{slug}"
         if link.startswith("/"):
             link = base + link
 
         prods.append({
-            "id": pai.get("id"),
-            "sku": pai.get("sku"),
-            "slug": slug,
-            "link": link,
-            "nome": (pai.get("nome") or slug).strip(),
-            "imagem": _primeira_imagem(pai),
-            "de": de,
-            "por": por,
-            "tamanhos": tamanhos,
-            "disponiveis": disponiveis,
-            "ativo": _ativo(pai),
-            "rank": 9999,
+            "id": pai.get("id"), "sku": pai.get("sku"), "slug": slug, "link": link,
+            "nome": (pai.get("nome") or slug).strip(), "imagem": _primeira_imagem(pai),
+            "de": de, "por": por, "tamanhos": tamanhos, "disponiveis": disponiveis,
+            "ativo": _ativo(pai), "rank": 9999,
         })
+    return [p for p in prods if p["ativo"]]
 
-    ativos = [p for p in prods if p["ativo"]]
-    log(f"Shoppub: {len(prods)} produtos (pais) · {len(ativos)} ativos · {len(filhos)} variações")
-    return ativos
+
+def catalogo(log=print):
+    """Varre o catálogo inteiro (uso 1x/dia, na seleção). Lento: ~430 páginas."""
+    prods = _montar(_rows(log), log, amostra=True)
+    log(f"Shoppub: {len(prods)} produtos ativos (catálogo completo)")
+    return prods
+
+
+def por_produtos(anteriores, log=print):
+    """Reconfere SÓ os produtos da vitrine atual, pela API filtrando por SKU (leve, p/ a checagem horária).
+
+    Para cada produto busca o SKU do pai e os SKUs das variações conhecidas (pai-<tamanho>),
+    assim pega De/Por/imagem e o estoque por tamanho sem varrer o catálogo inteiro.
+    """
+    skus = []
+    for p in anteriores:
+        ps = p.get("sku")
+        if not ps:
+            continue
+        skus.append(ps)
+        for t in (p.get("tamanhos") or p.get("disponiveis") or []):
+            skus.append(f"{ps}-{t}")
+    rows = []
+    vistos = set()
+    for sku in skus:
+        if sku in vistos:
+            continue
+        vistos.add(sku)
+        try:
+            d = _get("produtos/", log, sku=sku, page_size=100)
+            rows += d.get("results", [])
+        except SystemExit:
+            raise
+        except Exception as e:  # noqa
+            log(f"   falha ao reconferir {sku}: {e}")
+    prods = _montar(rows, log)
+    log(f"Shoppub: {len(prods)} produtos reconferidos por SKU ({len(vistos)} consultas)")
+    return prods
 
 
 def best_sellers(dias, log):

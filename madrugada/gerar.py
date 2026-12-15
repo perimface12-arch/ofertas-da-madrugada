@@ -203,14 +203,16 @@ def atualizar(selecao, produtos, cfg, hist, log=print):
 
 
 # ------------------------------------------------------------------ fonte: API Shoppub (De/Por/grade) + GA4 Windsor (mais vendidos)
-def produtos_do_site(cfg, log=print, so_slugs=None):
+def produtos_do_site(cfg, log=print, so_slugs=None, anteriores=None):
     """Candidatos com De, Por e grade, lidos da API da Shoppub (fonte confiável, sem Cloudflare).
 
     Preço De/Por e estoque por tamanho vêm da Shoppub; a gira ('mais vendidos') vem do GA4
-    (Windsor), mapeada por ID do site. Sem Tiny. so_slugs = reconferir só esses (hora em hora).
+    (Windsor), mapeada por ID do site. Sem Tiny.
+    anteriores (lista de produtos da vitrine) -> reconfere SÓ esses por SKU (leve, checagem horária);
+    sem anteriores -> varre o catálogo inteiro (seleção das 19h). so_slugs filtra o resultado.
     """
     from robo import shoppub as Shop
-    prods = Shop.catalogo(log)
+    prods = Shop.por_produtos(anteriores, log) if anteriores else Shop.catalogo(log)
     if not prods:
         log("⚠️ Catálogo da Shoppub indisponível nesta leitura (segue a última vitrine conferida).")
         return [], {}, {}
@@ -382,11 +384,12 @@ def main():
     else:
         salvo = json.loads(SELECAO_F.read_text("utf-8")) if SELECAO_F.exists() else {}
         anterior = salvo.get("produtos", [])
+        reconferir = anterior if a.modo == "atualizar" and anterior else None
         so = [p["slug"] for p in anterior] if a.modo == "atualizar" and anterior else None
         signal.signal(signal.SIGALRM, _estourou)
         signal.alarm(max(1, int(PRAZO_MIN[a.modo] * 60)))
         try:
-            brutos, feed, rank_venda = produtos_do_site(cfg, print, so)
+            brutos, feed, rank_venda = produtos_do_site(cfg, print, so, anteriores=reconferir)
         except PrazoEsgotado:
             if not anterior:
                 raise SystemExit(f"❌ Passou de {PRAZO_MIN[a.modo]} min (site lento) e não há vitrine anterior.")
