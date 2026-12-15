@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T17:20",
+ "atualizado": "2026-12-15T19:26",
  "produtos": [
   {
    "id": 76941,
@@ -209,7 +209,7 @@
    "nome": "Camiseta AX Up Down Preta",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/vkwjfxwu/file.jpeg",
    "de": 360.0,
-   "por": 104.21,
+   "por": 189.0,
    "tamanhos": [
     "P",
     "M",
@@ -225,11 +225,11 @@
    ],
    "ativo": true,
    "rank": 14,
-   "desconto": 71,
-   "pix": 99.0,
+   "desconto": 48,
+   "pix": 179.55,
    "parcelas": [
-    10,
-    10.42
+    12,
+    15.75
    ],
    "marca": "",
    "categoria": "Camiseta",
