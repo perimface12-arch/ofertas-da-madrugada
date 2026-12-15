@@ -80,7 +80,7 @@ def _img_url(x):
     if not x:
         return None
     if isinstance(x, dict):
-        for k in ("url", "imagem", "image", "src", "link", "grande", "media", "arquivo", "file", "caminho", "path", "foto"):
+        for k in ("foto_cdn", "url", "imagem", "image", "src", "link", "grande", "media", "arquivo", "file", "caminho", "path", "foto"):
             v = x.get(k)
             if v:
                 return _img_url(v)
