@@ -44,7 +44,7 @@ def _get(url, log, **params):
 
 def _rows(log):
     """Todas as páginas de /produtos/ (pais + variações de tamanho)."""
-    data = _get("produtos/", log, page_size=100)
+    data = _get("produtos/", log, page_size=250)
     # Descoberta: loga a estrutura real dos 2 primeiros registros uma única vez,
     # para confirmar os nomes dos campos (preço, estoque, atributos, imagens, pai/variação).
     if data.get("results"):
@@ -72,23 +72,51 @@ def _num(v):
         return None
 
 
-def _primeira_imagem(row):
-    im = row.get("imagens") or row.get("imagem") or row.get("fotos")
-    if isinstance(im, str):
-        return im
-    if isinstance(im, list) and im:
-        x = im[0]
-        if isinstance(x, str):
-            return x
-        if isinstance(x, dict):
-            return x.get("url") or x.get("imagem") or x.get("src") or x.get("link")
-    if isinstance(im, dict):
-        return im.get("url") or im.get("imagem") or im.get("src")
+CDN = "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/"
+
+
+def _img_url(x):
+    """Resolve uma imagem para URL do CDN. Aceita URL pronta, caminho (outlet360/media/...) ou dict."""
+    if not x:
+        return None
+    if isinstance(x, dict):
+        for k in ("url", "imagem", "image", "src", "link", "grande", "media", "arquivo", "file", "caminho", "path", "foto"):
+            v = x.get(k)
+            if v:
+                return _img_url(v)
+        return None
+    if isinstance(x, (int, float)):
+        return None  # só id numérico não dá pra montar a URL (precisa do hash do arquivo)
+    s = str(x)
+    if s.startswith("http"):
+        return s
+    if "/" in s:  # caminho tipo outlet360/media/uploads/produtos/foto/<hash>/file.jpeg
+        return CDN + s.lstrip("/")
     return None
 
 
-def _tamanho(row):
-    """Acha o rótulo de tamanho da variação nos atributos; senão, no sufixo do nome."""
+def _primeira_imagem(row):
+    im = row.get("imagens") or row.get("imagem") or row.get("fotos") or row.get("imagens_info")
+    if isinstance(im, list):
+        for x in im:
+            u = _img_url(x)
+            if u:
+                return u
+        return None
+    return _img_url(im)
+
+
+def _tamanho(row, parent_sku=None):
+    """Rótulo de tamanho da variação: 1º pelo sufixo do SKU (TOMH...-P -> P), senão pelos atributos."""
+    sku = str(row.get("sku") or "")
+    if parent_sku and sku.upper().startswith(str(parent_sku).upper()) and len(sku) > len(parent_sku):
+        suf = sku[len(parent_sku):].lstrip("-_. ").upper()
+        if suf:
+            return suf
+    if "-" in sku:
+        suf = sku.rsplit("-", 1)[-1].strip().upper()
+        if suf and suf != sku.upper():
+            return suf
     ats = row.get("atributos") or row.get("atributos_info") or []
     if isinstance(ats, dict):
         ats = list(ats.values())
@@ -100,8 +128,7 @@ def _tamanho(row):
             val = a.get("valor") or a.get("value") or a.get("opcao") or a.get("opção")
             if val:
                 return str(val).strip().upper()
-    m = re.search(r"[-–/]\s*([A-Za-z0-9]{1,4})\s*$", row.get("nome", "") or "")
-    return m.group(1).strip().upper() if m else None
+    return None
 
 
 def _ativo(row):
@@ -130,6 +157,16 @@ def catalogo(log=print):
     for parent, f in filhos:
         grupos.setdefault(str(parent), []).append(f)
 
+    # descoberta única: 1 pai COM variações (imagens cruas) + 1 variação crua, para conferir os campos
+    for pai0 in pais.values():
+        v0 = grupos.get(str(pai0.get("id")), []) or grupos.get(str(pai0.get("sku")), [])
+        if v0:
+            log("🔎 PAI com variações — imagens=" + json.dumps(pai0.get("imagens"), ensure_ascii=False)[:500])
+            log("🔎 VARIAÇÃO crua — " + json.dumps(
+                {k: v0[0].get(k) for k in ("sku", "parent", "parent_sku", "preco_de", "preco_por", "estoque", "atributos")},
+                ensure_ascii=False)[:500])
+            break
+
     prods = []
     sem_pai = 0
     for chave, pai in list(pais.items()):
@@ -139,6 +176,7 @@ def catalogo(log=print):
         pai["_visto"] = True
         vars_ = grupos.get(str(pai.get("id")), []) or grupos.get(str(pai.get("sku")), [])
         fonte_preco = vars_ or [pai]
+        psku = pai.get("sku")
 
         des = [d for d in (_num(v.get("preco_de")) for v in fonte_preco) if d]
         pors = [p for p in (_num(v.get("preco_por") or v.get("preco")) for v in fonte_preco) if p]
@@ -147,7 +185,7 @@ def catalogo(log=print):
 
         tamanhos, disponiveis = [], []
         for v in vars_:
-            t = _tamanho(v)
+            t = _tamanho(v, psku)
             if not t:
                 continue
             tamanhos.append(t)
