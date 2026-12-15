@@ -214,7 +214,8 @@ def produtos_do_site(cfg, log=print, so_slugs=None):
     from robo import catalogo as Cat
     ranking = Cat.ler_ranking(cfg, log, via_leitor=True)
     if not ranking:
-        raise SystemExit("❌ Ranking do site indisponível. Página NÃO atualizada.")
+        log("⚠️ Ranking do site indisponível nesta leitura (segue a última vitrine conferida).")
+        return [], {}, {}
     alvo = set(so_slugs) if so_slugs else None
     out = []
     for p in ranking:
@@ -378,6 +379,13 @@ def main():
             print(f"Página gerada (vitrine anterior): {SAIDA / 'index.html'}")
             return
         produtos = [enriquecer(p, cfg) for p in brutos if p.get("por") and p.get("de")]
+        if not produtos and anterior:
+            print("⚠️ Fonte indisponível nesta leitura: republica a última vitrine conferida (nenhuma troca por página vazia).")
+            salvo["produtos"] = anterior
+            html = renderizar(anterior, cfg, *ids_rastreamento(cfg))
+            publicar_pasta(html, cfg)
+            print(f"Página gerada (vitrine anterior): {SAIDA / 'index.html'}")
+            return
         print(f"Conferidos no site: {len(produtos)} produtos (De, Por e grade do ranking do site)")
         ga4, pixel = ids_rastreamento(cfg)
         print(f"Rastreamento: GTM={cfg['madrugada'].get('gtm_id') or '—'} · GA4 direto={'—' if cfg['madrugada'].get('gtm_id') else (ga4 or '—')} · Pixel Meta={pixel or '—'}")
@@ -407,8 +415,13 @@ def main():
 
     if not selecao and not a.demo:
         # nunca troca uma vitrine cheia por uma vazia (ex.: site fora do ar ou ranking vazio)
-        raise SystemExit("❌ Seleção saiu VAZIA (0 produtos conferidos). Página e seleção anteriores mantidas. "
-                         "Veja os avisos de leitura do site acima.")
+        if anterior:
+            print("⚠️ Seleção vazia: republica a última vitrine conferida.")
+            html = renderizar(anterior, cfg, *ids_rastreamento(cfg))
+            publicar_pasta(html, cfg)
+            print(f"Página gerada (vitrine anterior): {SAIDA / 'index.html'}")
+            return
+        raise SystemExit("❌ Seleção saiu VAZIA e não há vitrine anterior para manter.")
 
     v = sum(1 for p in selecao if p["origem"] == "mais_vendido")
     print(f"Vitrine: {len(selecao)} produtos ({v} mais vendidos · {len(selecao) - v} maior desconto)")
