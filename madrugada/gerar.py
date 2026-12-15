@@ -28,7 +28,7 @@ DADOS = RAIZ / "dados"
 SAIDA = RAIZ / "docs"                     # pasta publicada no GitHub Pages (main /docs)
 SELECAO_F = DADOS / "madrugada_selecao.json"
 MODELO = RAIZ / "madrugada" / "pagina.html"
-PRAZO_MIN = {"selecionar": 38, "atualizar": 14}  # passou disso (Tiny lento/bloqueado): publica a última vitrine conferida
+PRAZO_MIN = {"selecionar": 38, "atualizar": 14}  # passou disso (site lento/bloqueado): publica a última vitrine conferida
 QTD_RESERVAS = 15                                # candidatos já conferidos às 19h para repor quem esgotar
 
 
@@ -202,86 +202,33 @@ def atualizar(selecao, produtos, cfg, hist, log=print):
 
 
 
-# ------------------------------------------------------------------ fonte: feed do site + GA4 + Tiny (+ De conferido no site)
-def _confirmar(slug, f, rank, cfg, log, cache_tiny):
-    """Produto com preço e grade conferidos: Por = feed do site, De = página do produto, grade = estoque do Tiny."""
-    from robo import tiny as Ti
-    prod = cache_tiny.get(slug)
-    if prod is None:
-        prod = Ti.produto_por_nome(f.get("titulo", ""), slug) or False
-        cache_tiny[slug] = prod
-    if not prod:
-        return None
-    cand = Ti._montar(prod, f, rank, 0, [])          # De conferido na página do produto (site)
-    cand["disponiveis"] = cand["tamanhos"] = Ti.tamanhos_com_estoque(prod)
-    return cand
-
-
+# ------------------------------------------------------------------ fonte: ranking "Mais vendidos" do próprio site (De/Por/grade)
 def produtos_do_site(cfg, log=print, so_slugs=None):
-    """Candidatos com preço e grade confirmados. so_slugs = só reconferir esses (atualização de hora em hora)."""
-    from robo import catalogo as Cat
-    from robo import tiny as Ti
-    M = cfg["madrugada"]
-    feed = Cat.ler_feed(cfg, log)
-    if len(feed) < 100:
-        raise SystemExit("❌ Feed do site indisponível. Página NÃO atualizada.")
-    feed = {s: f for s, f in feed.items() if f.get("disponivel", True) and f.get("por") and f.get("imagem")
-            and not re.search(r"\bkit\b", f.get("titulo", ""), re.I)}
-    por_id = {f["id"]: s for s, f in feed.items() if f.get("id")}
-    vendas = Ti.vendas_ga4(15, log) if os.environ.get("WINDSOR_API_KEY") else {}
-    rank_venda = {}
-    for i, (iid, q) in enumerate(sorted(vendas.items(), key=lambda x: -x[1]), 1):
-        if iid in por_id and por_id[iid] not in rank_venda:
-            rank_venda[por_id[iid]] = (len(rank_venda) + 1, q)
-    cache_tiny = {}
-    out = []
-    if so_slugs:
-        for s in so_slugs:
-            if s in feed:
-                c = _confirmar(s, feed[s], rank_venda.get(s, (9999, 0))[0], cfg, log, cache_tiny)
-                if c:
-                    out.append(c)
-        return out, feed, rank_venda
+    """Candidatos com De, Por e grade, lidos do ranking 'Mais vendidos' do próprio site.
 
-    # 1) mais vendidos: GA4 15 dias, na ordem
-    alvo_v = M["qtd_mais_vendidos"] * 3
-    for s, (rk, q) in sorted(rank_venda.items(), key=lambda x: x[1][0]):
-        if sum(1 for c in out if c.get("_lista") == "v") >= alvo_v or rk > 150:
-            break
-        c = _confirmar(s, feed[s], rk, cfg, log, cache_tiny)
-        if c and c["desconto"] >= M["desconto_minimo_mais_vendidos"] and len(c["disponiveis"]) >= M["tamanhos_minimos"]:
-            c["_lista"] = "v"
-            out.append(c)
-            log(f"   ⭐ #{rk} {c['nome']} · {q:.0f} vendidos · {c['desconto']}% OFF · {len(c['disponiveis'])} tam.")
-    # 2) maior desconto: preço cheio do Tiny (estimativa) x Por do site; confirma os melhores no site
-    estim = []
-    pagina = 1
-    nomes = {f.get("titulo", "").strip().lower(): s for s, f in feed.items()}
-    while pagina <= 80:
-        r = Ti.tiny("produtos.pesquisa", pesquisa="", pagina=pagina)
-        for it in r.get("produtos", []) or []:
-            pr = it["produto"]
-            s = nomes.get((pr.get("nome") or "").strip().lower())
-            de = float(pr.get("preco") or 0)
-            if s and de > 0 and s not in {c["slug"] for c in out}:
-                d = int((1 - feed[s]["por"] / de) * 100 + 0.5)
-                estim.append((d, s))
-        if pagina >= int(r.get("numero_paginas", 1) or 1):
-            break
-        pagina += 1
-    log(f"Tiny: {len(estim)} produtos do feed com preço cheio para estimar o desconto")
-    alvo_d = (M["qtd_total"] - M["qtd_mais_vendidos"]) * 3
-    n_d = 0
-    for d, s in sorted(set(estim), reverse=True):
-        if n_d >= alvo_d or d < M["desconto_minimo_maior_desconto"]:
-            break
-        c = _confirmar(s, feed[s], rank_venda.get(s, (9999, 0))[0], cfg, log, cache_tiny)
-        if c and c["desconto"] >= M["desconto_minimo_maior_desconto"] and len(c["disponiveis"]) >= M["tamanhos_minimos"]:
-            c["_lista"] = "d"
-            out.append(c)
-            n_d += 1
-            log(f"   🏷️ {c['desconto']}% OFF {c['nome']} · {len(c['disponiveis'])} tam.")
-    return out, feed, rank_venda
+    Fonte ÚNICA (sem Tiny, sem Windsor): o ranking do site já traz, por peça, o preço De
+    riscado, o Por e os tamanhos com estoque. A ordem do ranking (compras_desc) já é a de
+    mais vendidos; o maior desconto sai da mesma lista ordenada por % OFF, na seleção.
+    so_slugs = reconferir só esses (atualização de hora em hora).
+    """
+    from robo import catalogo as Cat
+    ranking = Cat.ler_ranking(cfg, log, via_leitor=True)
+    if not ranking:
+        raise SystemExit("❌ Ranking do site indisponível. Página NÃO atualizada.")
+    alvo = set(so_slugs) if so_slugs else None
+    out = []
+    for p in ranking:
+        if alvo is not None and p["slug"] not in alvo:
+            continue
+        if re.search(r"\bkit\b", p.get("nome", ""), re.I):
+            continue
+        if not (p.get("por") and p.get("de") and p["de"] > p["por"]
+                and p.get("imagem") and p.get("disponiveis")):
+            continue
+        out.append(p)
+    log(f"Ranking do site: {len(out)} candidatos com De/Por e grade"
+        + (f" (reconferindo {len(alvo)})" if alvo is not None else ""))
+    return out, {}, {}
 
 # ------------------------------------------------------------------ página
 def ids_rastreamento(cfg):
@@ -423,15 +370,15 @@ def main():
             brutos, feed, rank_venda = produtos_do_site(cfg, print, so)
         except PrazoEsgotado:
             if not anterior:
-                raise SystemExit(f"❌ Passou de {PRAZO_MIN[a.modo]} min (Tiny lento) e não há vitrine anterior.")
-            print(f"⚠️ Passou de {PRAZO_MIN[a.modo]} min (Tiny lento ou bloqueado): publica a última vitrine conferida")
+                raise SystemExit(f"❌ Passou de {PRAZO_MIN[a.modo]} min (site lento) e não há vitrine anterior.")
+            print(f"⚠️ Passou de {PRAZO_MIN[a.modo]} min (site lento ou bloqueado): publica a última vitrine conferida")
             salvo["produtos"] = anterior
             html = renderizar(anterior, cfg, *ids_rastreamento(cfg))
             publicar_pasta(html, cfg)
             print(f"Página gerada (vitrine anterior): {SAIDA / 'index.html'}")
             return
         produtos = [enriquecer(p, cfg) for p in brutos if p.get("por") and p.get("de")]
-        print(f"Conferidos no site: {len(produtos)} produtos (Por do feed, De da página do produto, grade do Tiny)")
+        print(f"Conferidos no site: {len(produtos)} produtos (De, Por e grade do ranking do site)")
         ga4, pixel = ids_rastreamento(cfg)
         print(f"Rastreamento: GTM={cfg['madrugada'].get('gtm_id') or '—'} · GA4 direto={'—' if cfg['madrugada'].get('gtm_id') else (ga4 or '—')} · Pixel Meta={pixel or '—'}")
         if a.modo == "atualizar" and anterior:
@@ -459,9 +406,9 @@ def main():
         reservas_novas = [p["slug"] for p in selecionar(resto, cfg, hist)][:QTD_RESERVAS] if resto else []
 
     if not selecao and not a.demo:
-        # nunca troca uma vitrine cheia por uma vazia (ex.: Tiny fora do ar ou token inválido)
+        # nunca troca uma vitrine cheia por uma vazia (ex.: site fora do ar ou ranking vazio)
         raise SystemExit("❌ Seleção saiu VAZIA (0 produtos conferidos). Página e seleção anteriores mantidas. "
-                         "Veja os avisos do Tiny acima.")
+                         "Veja os avisos de leitura do site acima.")
 
     v = sum(1 for p in selecao if p["origem"] == "mais_vendido")
     print(f"Vitrine: {len(selecao)} produtos ({v} mais vendidos · {len(selecao) - v} maior desconto)")

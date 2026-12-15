@@ -62,12 +62,9 @@ jobs:
           fi
       - name: Selecionar produtos e gerar a página
         env:
-          TINY_API_TOKEN: ${{ secrets.TINY_API_TOKEN }}
-          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
           SITE_TOKEN: ${{ secrets.SITE_TOKEN }}
           JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
         run: |
-          if [ -z "$TINY_API_TOKEN" ]; then echo "::error::Falta o secret TINY_API_TOKEN"; exit 1; fi
           python -m madrugada.gerar --modo "${{ steps.modo.outputs.modo }}"
       - name: Guardar seleção e página (commit em docs/)
         run: |
