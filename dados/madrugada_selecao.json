@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:26",
+ "atualizado": "2026-12-16T05:09",
  "produtos": [
   {
    "id": 76941,
@@ -146,7 +146,7 @@
     "XXXL"
    ],
    "ativo": true,
-   "rank": 3,
+   "rank": 9,
    "desconto": 49,
    "pix": 182.4,
    "parcelas": [
@@ -186,7 +186,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 5,
+   "rank": 6,
    "desconto": 35,
    "pix": 160.55,
    "parcelas": [
@@ -200,44 +200,6 @@
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.115
-  },
-  {
-   "id": 96034,
-   "sku": "ARMA000000626",
-   "slug": "camiseta-ax-up-down-preta",
-   "link": "https://www.outlet360.com.br/produto/camiseta-ax-up-down-preta",
-   "nome": "Camiseta AX Up Down Preta",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/vkwjfxwu/file.jpeg",
-   "de": 360.0,
-   "por": 189.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "ativo": true,
-   "rank": 14,
-   "desconto": 48,
-   "pix": 179.55,
-   "parcelas": [
-    12,
-    15.75
-   ],
-   "marca": "",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-ax-up-down",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.71
   },
   {
    "id": 37560,
@@ -263,7 +225,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 6,
+   "rank": 3,
    "desconto": 30,
    "pix": 182.4,
    "parcelas": [
@@ -302,7 +264,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 9999,
+   "rank": 20,
    "desconto": 56,
    "pix": 217.55,
    "parcelas": [
@@ -341,7 +303,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 7,
+   "rank": 5,
    "desconto": 33,
    "pix": 274.55,
    "parcelas": [
@@ -380,7 +342,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 16,
+   "rank": 19,
    "desconto": 52,
    "pix": 227.05,
    "parcelas": [
@@ -422,7 +384,7 @@
     "50"
    ],
    "ativo": true,
-   "rank": 8,
+   "rank": 7,
    "desconto": 39,
    "pix": 274.55,
    "parcelas": [
@@ -462,7 +424,7 @@
     "44"
    ],
    "ativo": true,
-   "rank": 15,
+   "rank": 14,
    "desconto": 51,
    "pix": 399.0,
    "parcelas": [
@@ -501,7 +463,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 9,
+   "rank": 8,
    "desconto": 45,
    "pix": 329.0,
    "parcelas": [
@@ -541,7 +503,7 @@
     "XXXL"
    ],
    "ativo": true,
-   "rank": 11,
+   "rank": 16,
    "desconto": 49,
    "pix": 182.4,
    "parcelas": [
@@ -564,7 +526,7 @@
    "nome": "Camisa Polo RL Colored Cinza",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/abqminde/camisa-polo-rl-colored-cinza-1.jpg",
    "de": 309.9,
-   "por": 239.0,
+   "por": 259.9,
    "tamanhos": [
     "G",
     "GG",
@@ -581,11 +543,11 @@
    ],
    "ativo": true,
    "rank": 10,
-   "desconto": 23,
-   "pix": 227.05,
+   "desconto": 16,
+   "pix": 246.9,
    "parcelas": [
     12,
-    19.92
+    21.66
    ],
    "marca": "Ralph Lauren",
    "categoria": "Polo",
@@ -618,7 +580,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 19,
+   "rank": 18,
    "desconto": 47,
    "pix": 293.55,
    "parcelas": [
@@ -657,7 +619,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 17,
+   "rank": 15,
    "desconto": 46,
    "pix": 113.05,
    "parcelas": [
@@ -696,7 +658,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 18,
+   "rank": 17,
    "desconto": 46,
    "pix": 139.0,
    "parcelas": [
@@ -739,7 +701,7 @@
     "50"
    ],
    "ativo": true,
-   "rank": 13,
+   "rank": 12,
    "desconto": 39,
    "pix": 274.55,
    "parcelas": [
@@ -779,7 +741,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 12,
+   "rank": 11,
    "desconto": 38,
    "pix": 236.55,
    "parcelas": [
@@ -793,12 +755,51 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.74
+  },
+  {
+   "id": 39890,
+   "sku": "TOMH0000002",
+   "slug": "camisa-polo-tommy-hilfiger-branca",
+   "link": "https://www.outlet360.com.br/produto/camisa-polo-tommy-hilfiger-branca",
+   "nome": "Camisa Polo Tommy Hilfiger Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/awnrheli/camisa-polo-tommy-hilfiger-branca-1.jpg",
+   "de": 400.0,
+   "por": 209.47,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 31,
+   "desconto": 48,
+   "pix": 199.0,
+   "parcelas": [
+    12,
+    17.46
+   ],
+   "marca": "Tommy Hilfiger",
+   "categoria": "Polo",
+   "modelo": "camisa-polo-tommy-hilfiger",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.325
   }
  ],
  "reservas": [
   "camiseta-rl-pima-colored-branca",
   "camiseta-basica-rl-vermelha",
-  "camisa-polo-tommy-hilfiger-branca",
   "camiseta-tommy-hilfiger-basica-cinza",
   "camiseta-lacoste-algodao-pima-branca",
   "camiseta-ax-minimalist-bege",
