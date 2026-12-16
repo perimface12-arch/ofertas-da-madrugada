@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-16T05:09",
+ "atualizado": "2026-12-16T09:47",
  "produtos": [
   {
-   "id": 76941,
-   "sku": "RALP0000001101",
-   "slug": "camiseta-rl-pima-colored-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-rl-pima-colored-azul-marinho",
-   "nome": "Camiseta RL Pima Colored Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pdpzvcxk/file.jpeg",
+   "id": 76669,
+   "sku": "RALP0000001099",
+   "slug": "camiseta-rl-pima-colored-branca",
+   "link": "https://www.outlet360.com.br/produto/camiseta-rl-pima-colored-branca",
+   "nome": "Camiseta RL Pima Colored Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/xiklupax/file.jpeg",
    "de": 409.0,
    "por": 188.42,
    "tamanhos": [
@@ -21,10 +21,11 @@
     "G",
     "GG",
     "M",
-    "P"
+    "P",
+    "XXL"
    ],
    "ativo": true,
-   "rank": 1,
+   "rank": 28,
    "desconto": 54,
    "pix": 179.0,
    "parcelas": [
@@ -34,20 +35,338 @@
    "marca": "Ralph Lauren",
    "categoria": "Camiseta",
    "modelo": "camiseta-rl-pima-colored",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.4
+  },
+  {
+   "id": 39023,
+   "sku": "RALP000000108",
+   "slug": "camiseta-basica-rl-preta",
+   "link": "https://www.outlet360.com.br/produto/camiseta-basica-rl-preta",
+   "nome": "Camiseta Básica RL Preta",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mftgcbew/file.jpeg",
+   "de": 379.0,
+   "por": 192.0,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "disponiveis": [
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 34,
+   "desconto": 49,
+   "pix": 182.4,
+   "parcelas": [
+    12,
+    16.0
+   ],
+   "marca": "Ralph Lauren",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-basica-rl",
    "n_tamanhos": 4,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.525
+   "apelo": 1.32
   },
   {
-   "id": 39576,
-   "sku": "TOMH000000213",
-   "slug": "camisa-tommy-hilfiger-oxford-regular-fit-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-oxford-regular-fit-branca",
-   "nome": "Camisa Tommy Hilfiger Oxford Regular Fit Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/jycvbxps/file.jpeg",
-   "de": 675.0,
-   "por": 249.0,
+   "id": 96595,
+   "sku": "ARAM000000649",
+   "slug": "camiseta-aramis-basica-verde-militar",
+   "link": "https://www.outlet360.com.br/produto/camiseta-aramis-basica-verde-militar",
+   "nome": "Camiseta Aramis Básica Verde Militar",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/rfrxtcyk/file.jpeg",
+   "de": 189.0,
+   "por": 119.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 21,
+   "desconto": 37,
+   "pix": 113.05,
+   "parcelas": [
+    11,
+    10.82
+   ],
+   "marca": "Aramis",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-aramis-basica",
+   "n_tamanhos": 3,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.265
+  },
+  {
+   "id": 37831,
+   "sku": "LAC00000028",
+   "slug": "camiseta-lacoste-algodao-pima-branca",
+   "link": "https://www.outlet360.com.br/produto/camiseta-lacoste-algodao-pima-branca",
+   "nome": "Camiseta Lacoste Pima Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/dzgvhbbb/camiseta-lacoste-pima-branca-1.jpg",
+   "de": 429.0,
+   "por": 289.0,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 26,
+   "desconto": 33,
+   "pix": 274.55,
+   "parcelas": [
+    12,
+    24.08
+   ],
+   "marca": "Lacoste",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-lacoste-pima",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.2
+  },
+  {
+   "id": 38370,
+   "sku": "TOMH00000015",
+   "slug": "camiseta-tommy-hilfiger-basica-cinza",
+   "link": "https://www.outlet360.com.br/produto/camiseta-tommy-hilfiger-basica-cinza",
+   "nome": "Camiseta Tommy Hilfiger Básica Cinza",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/qwqgtedz/file.jpeg",
+   "de": 260.0,
+   "por": 169.0,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 32,
+   "desconto": 35,
+   "pix": 160.55,
+   "parcelas": [
+    12,
+    14.08
+   ],
+   "marca": "Tommy Hilfiger",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-tommy-hilfiger-basica",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.19
+  },
+  {
+   "id": 39453,
+   "sku": "VOLD000000226",
+   "slug": "camisa-versatiold-linho-custom-fit-areia-henley",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-linho-custom-fit-areia-henley",
+   "nome": "Camisa VersatiOld Linho Custom Fit Areia Henley",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/lgdrqhog/dsc_8751.jpg",
+   "de": 270.0,
+   "por": 119.0,
+   "tamanhos": [
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 112,
+   "desconto": 56,
+   "pix": 113.05,
+   "parcelas": [
+    11,
+    10.82
+   ],
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-linho-custom-fit-henley",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 1.0
+  },
+  {
+   "id": 37551,
+   "sku": "TOMH00000051",
+   "slug": "camiseta-tommy-hilfiger-1985-branca",
+   "link": "https://www.outlet360.com.br/produto/camiseta-tommy-hilfiger-1985-branca",
+   "nome": "Camiseta Tommy Hilfiger 1985 Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ixyhqkjr/file.jpeg",
+   "de": 273.0,
+   "por": 192.0,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 50,
+   "desconto": 30,
+   "pix": 182.4,
+   "parcelas": [
+    12,
+    16.0
+   ],
+   "marca": "Tommy Hilfiger",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-tommy-hilfiger-1985",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.05
+  },
+  {
+   "id": 40387,
+   "sku": "TOMH000000257",
+   "slug": "calca-sarja-tommy-hilfiger-bege",
+   "link": "https://www.outlet360.com.br/produto/calca-sarja-tommy-hilfiger-bege",
+   "nome": "Calça Sarja Tommy Hilfiger Bege",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/triremjg/d66292ce-7581-4c94-82e6-90df5c7cb087.jpeg",
+   "de": 520.0,
+   "por": 247.0,
+   "tamanhos": [
+    "50",
+    "48",
+    "46",
+    "44",
+    "42",
+    "40",
+    "38"
+   ],
+   "disponiveis": [
+    "48",
+    "46",
+    "44",
+    "42",
+    "40",
+    "38"
+   ],
+   "ativo": true,
+   "rank": 106,
+   "desconto": 53,
+   "pix": 234.65,
+   "parcelas": [
+    12,
+    20.58
+   ],
+   "marca": "Tommy Hilfiger",
+   "categoria": "Calça",
+   "modelo": "calca-sarja-tommy-hilfiger",
+   "n_tamanhos": 6,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 1.0
+  },
+  {
+   "id": 40420,
+   "sku": "RALP00000061",
+   "slug": "calca-sarja-rl-preta",
+   "link": "https://www.outlet360.com.br/produto/calca-sarja-rl-preta",
+   "nome": "Calça Sarja Slim RL Preta",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/twzoioof/calca-sarja-rl-preta-1.jpg",
+   "de": 400.0,
+   "por": 289.0,
+   "tamanhos": [
+    "40",
+    "38",
+    "48",
+    "46",
+    "44",
+    "42",
+    "50"
+   ],
+   "disponiveis": [
+    "40",
+    "38",
+    "48",
+    "46",
+    "44",
+    "42",
+    "50"
+   ],
+   "ativo": true,
+   "rank": 63,
+   "desconto": 28,
+   "pix": 274.55,
+   "parcelas": [
+    12,
+    24.08
+   ],
+   "marca": "Ralph Lauren",
+   "categoria": "Calça",
+   "modelo": "calca-sarja-slim-rl",
+   "n_tamanhos": 7,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 0.965
+  },
+  {
+   "id": 38117,
+   "sku": "RALP000000822",
+   "slug": "shorts-sarja-rl-chumbo",
+   "link": "https://www.outlet360.com.br/produto/shorts-sarja-rl-chumbo",
+   "nome": "Shorts Sarja RL Chumbo",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/navbviic/shorts-sarja-rl-chumbo-1.jpg",
+   "de": 459.0,
+   "por": 215.0,
    "tamanhos": [
     "XXL",
     "P",
@@ -63,30 +382,69 @@
     "G"
    ],
    "ativo": true,
-   "rank": 2,
-   "desconto": 63,
-   "pix": 236.55,
+   "rank": 243,
+   "desconto": 53,
+   "pix": 204.25,
    "parcelas": [
     12,
-    20.75
+    17.92
    ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Camisa",
-   "modelo": "camisa-tommy-hilfiger-oxford-regular-fit",
+   "marca": "Ralph Lauren",
+   "categoria": "Bermuda",
+   "modelo": "shorts-sarja-rl",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.53
+  },
+  {
+   "id": 58372,
+   "sku": "VOLD000000253",
+   "slug": "camiseta-versatiold-pima-cotton-branca",
+   "link": "https://www.outlet360.com.br/produto/camiseta-versatiold-pima-cotton-branca",
+   "nome": "Camiseta Básica Versatiold Pima Cotton Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/zavkefre/file.jpeg",
+   "de": 157.0,
+   "por": 122.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 93,
+   "desconto": 22,
+   "pix": 115.9,
+   "parcelas": [
+    12,
+    10.17
+   ],
+   "marca": "",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-basica-versatiold-pima-cotton",
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.52
+   "apelo": 0.755
   },
   {
-   "id": 93889,
-   "sku": "TOMH000000908",
-   "slug": "calca-sarja-tommy-hilfiger-azul-indigo",
-   "link": "https://www.outlet360.com.br/produto/calca-sarja-tommy-hilfiger-azul-indigo",
-   "nome": "Calça Sarja Tommy Hilfiger Azul Índigo",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ztdllhta/bc5cc534-97bf-4746-b8db-1f4ee6a5e015.jpeg",
-   "de": 520.0,
-   "por": 247.0,
+   "id": 95406,
+   "sku": "LAC00000073",
+   "slug": "calca-sarja-lacoste-chumbo",
+   "link": "https://www.outlet360.com.br/produto/calca-sarja-lacoste-chumbo",
+   "nome": "Calça Lacoste Chino em Sarja Stretch Chumbo",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/chlgjomo/31f83d01-bb86-4d07-8e10-6a32a4a6d6b2.jpeg",
+   "de": 849.0,
+   "por": 420.0,
    "tamanhos": [
     "38",
     "40",
@@ -105,307 +463,67 @@
     "48"
    ],
    "ativo": true,
-   "rank": 4,
-   "desconto": 53,
-   "pix": 234.65,
+   "rank": 155,
+   "desconto": 51,
+   "pix": 399.0,
    "parcelas": [
     12,
-    20.58
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Calça",
-   "modelo": "calca-sarja-tommy-hilfiger",
-   "n_tamanhos": 6,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.305
-  },
-  {
-   "id": 39065,
-   "sku": "RALP000000164",
-   "slug": "camiseta-basica-rl-branca",
-   "link": "https://www.outlet360.com.br/produto/camiseta-basica-rl-branca",
-   "nome": "Camiseta Básica RL Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/dhzdgqfc/file.jpeg",
-   "de": 379.0,
-   "por": 192.0,
-   "tamanhos": [
-    "GG",
-    "P",
-    "M",
-    "G",
-    "XXL",
-    "XXXL"
-   ],
-   "disponiveis": [
-    "GG",
-    "P",
-    "M",
-    "G",
-    "XXL",
-    "XXXL"
-   ],
-   "ativo": true,
-   "rank": 9,
-   "desconto": 49,
-   "pix": 182.4,
-   "parcelas": [
-    12,
-    16.0
-   ],
-   "marca": "Ralph Lauren",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-basica-rl",
-   "n_tamanhos": 6,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.285
-  },
-  {
-   "id": 38467,
-   "sku": "TOMH00000020",
-   "slug": "camiseta-tommy-hilfiger-basica-bege",
-   "link": "https://www.outlet360.com.br/produto/camiseta-tommy-hilfiger-basica-bege",
-   "nome": "Camiseta Tommy Hilfiger Básica Bege",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hpewmnsw/file.jpeg",
-   "de": 260.0,
-   "por": 169.0,
-   "tamanhos": [
-    "XXXL",
-    "XXL",
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "disponiveis": [
-    "XXL",
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "ativo": true,
-   "rank": 6,
-   "desconto": 35,
-   "pix": 160.55,
-   "parcelas": [
-    12,
-    14.08
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-tommy-hilfiger-basica",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.115
-  },
-  {
-   "id": 37560,
-   "sku": "TOMH00000024",
-   "slug": "camiseta-tommy-hilfiger-1985-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-tommy-hilfiger-1985-azul-marinho",
-   "nome": "Camiseta Tommy Hilfiger 1985 Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/cpseehdj/file.jpeg",
-   "de": 273.0,
-   "por": 192.0,
-   "tamanhos": [
-    "XXXL",
-    "XXL",
-    "GG",
-    "P",
-    "M",
-    "G"
-   ],
-   "disponiveis": [
-    "GG",
-    "P",
-    "M",
-    "G"
-   ],
-   "ativo": true,
-   "rank": 3,
-   "desconto": 30,
-   "pix": 182.4,
-   "parcelas": [
-    12,
-    16.0
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-tommy-hilfiger-1985",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.015
-  },
-  {
-   "id": 91090,
-   "sku": "ARAM000000520",
-   "slug": "camisa-polo-aramis-basica-cinza",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-basica-cinza",
-   "nome": "Camisa Polo Aramis Básica Cinza",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/zuqzcqiz/b4297a18-3308-4758-8887-289d5307d514.jpeg",
-   "de": 526.0,
-   "por": 229.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 20,
-   "desconto": 56,
-   "pix": 217.55,
-   "parcelas": [
-    12,
-    19.08
-   ],
-   "marca": "Aramis",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-aramis-basica",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.56
-  },
-  {
-   "id": 37810,
-   "sku": "LAC00000032",
-   "slug": "camiseta-lacoste-algodao-pima-vermelha",
-   "link": "https://www.outlet360.com.br/produto/camiseta-lacoste-algodao-pima-vermelha",
-   "nome": "Camiseta Lacoste Pima Vermelha",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/zyrwqxnu/camiseta-lacoste-pima-vermelha-1.jpg",
-   "de": 429.0,
-   "por": 289.0,
-   "tamanhos": [
-    "XXXL",
-    "XXL",
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "ativo": true,
-   "rank": 5,
-   "desconto": 33,
-   "pix": 274.55,
-   "parcelas": [
-    12,
-    24.08
+    35.0
    ],
    "marca": "Lacoste",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-lacoste-pima",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.015
-  },
-  {
-   "id": 88345,
-   "sku": "ARAM000000356",
-   "slug": "camisa-polo-aramis-3-frisos-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-3-frisos-branca",
-   "nome": "Camisa Polo Aramis 3 Frisos Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/fwpvsqbj/2fa228e5-cdc2-4681-8d18-dc0c47a0e31f.jpeg",
-   "de": 502.0,
-   "por": 239.0,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 19,
-   "desconto": 52,
-   "pix": 227.05,
-   "parcelas": [
-    12,
-    19.92
-   ],
-   "marca": "Aramis",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-aramis-3-frisos",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.52
-  },
-  {
-   "id": 40429,
-   "sku": "RALP00000060",
-   "slug": "calca-sarja-rl-chumbo",
-   "link": "https://www.outlet360.com.br/produto/calca-sarja-rl-chumbo",
-   "nome": "Calça Sarja Slim RL Chumbo",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mnjawghl/calca-sarja-rl-chumbo-1.jpg",
-   "de": 470.0,
-   "por": 289.0,
-   "tamanhos": [
-    "48",
-    "46",
-    "44",
-    "42",
-    "40",
-    "38",
-    "50"
-   ],
-   "disponiveis": [
-    "48",
-    "46",
-    "44",
-    "42",
-    "40",
-    "50"
-   ],
-   "ativo": true,
-   "rank": 7,
-   "desconto": 39,
-   "pix": 274.55,
-   "parcelas": [
-    12,
-    24.08
-   ],
-   "marca": "Ralph Lauren",
    "categoria": "Calça",
-   "modelo": "calca-sarja-slim-rl",
+   "modelo": "calca-lacoste-chino-em-sarja-stretch",
    "n_tamanhos": 6,
    "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.065
+   "origem": "maior_desconto",
+   "apelo": 0.735
   },
   {
-   "id": 95374,
-   "sku": "LAC000000103",
-   "slug": "calca-sarja-lacoste-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/calca-sarja-lacoste-azul-marinho",
-   "nome": "Calça Lacoste Chino em Sarja Stretch Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/asfjcbec/076f313d-77d2-4ae7-ae10-4f54b8f5bc28.jpeg",
+   "id": 98912,
+   "sku": "RALP0000001288",
+   "slug": "camisa-rl-linho-custom-fit-verde-mescla",
+   "link": "https://www.outlet360.com.br/produto/camisa-rl-linho-custom-fit-verde-mescla",
+   "nome": "Camisa RL Linho Custom Fit Verde Mescla",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hoqxwslu/e1cbc9e2-51c9-41d3-a97e-22b93c344065.jpeg",
+   "de": 550.0,
+   "por": 440.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 95,
+   "desconto": 20,
+   "pix": 418.0,
+   "parcelas": [
+    12,
+    36.67
+   ],
+   "marca": "Ralph Lauren",
+   "categoria": "Camisa",
+   "modelo": "camisa-rl-linho-custom-fit",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 0.725
+  },
+  {
+   "id": 95390,
+   "sku": "LAC000000101",
+   "slug": "calca-sarja-lacoste-whisky",
+   "link": "https://www.outlet360.com.br/produto/calca-sarja-lacoste-whisky",
+   "nome": "Calça Lacoste Chino em Sarja Stretch Whisky",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/jgdkrwjj/bb5e18bf-566a-4517-90fe-5f6953b4e71a.jpeg",
    "de": 849.0,
    "por": 420.0,
    "tamanhos": [
@@ -421,10 +539,12 @@
     "38",
     "40",
     "42",
-    "44"
+    "44",
+    "46",
+    "48"
    ],
    "ativo": true,
-   "rank": 14,
+   "rank": 322,
    "desconto": 51,
    "pix": 399.0,
    "parcelas": [
@@ -433,20 +553,59 @@
    ],
    "marca": "Lacoste",
    "categoria": "Calça",
-   "modelo": "calca-lacoste-chino-em-sarja-stretch",
-   "n_tamanhos": 4,
+   "modelo": "calca-lacoste-chino-em-sarja-stretch-whisky",
+   "n_tamanhos": 6,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.51
   },
   {
-   "id": 39557,
-   "sku": "TOMH000000219",
-   "slug": "camisa-tommy-hilfiger-classic-regular-fit-preta",
-   "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-classic-regular-fit-preta",
-   "nome": "Camisa Tommy Hilfiger Classic Regular Fit Preta",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hqoakdmk/file.jpeg",
-   "de": 626.0,
+   "id": 97834,
+   "sku": "ARAM000000610",
+   "slug": "camiseta-aramis-monocromatica-cinza",
+   "link": "https://www.outlet360.com.br/produto/camiseta-aramis-monocromatica-cinza",
+   "nome": "Camiseta Aramis Monocromática Cinza",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/maugtwaw/file.jpeg",
+   "de": 184.0,
+   "por": 114.74,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 99,
+   "desconto": 38,
+   "pix": 109.0,
+   "parcelas": [
+    11,
+    10.43
+   ],
+   "marca": "Aramis",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-aramis-monocromatica",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 0.885
+  },
+  {
+   "id": 39581,
+   "sku": "TOMH000000211",
+   "slug": "camisa-tommy-hilfiger-oxford-regular-fit-azul-claro",
+   "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-oxford-regular-fit-azul-claro",
+   "nome": "Camisa Tommy Hilfiger Oxford Regular Fit Azul Claro",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pduxobgi/file.jpeg",
+   "de": 675.0,
    "por": 346.32,
    "tamanhos": [
     "XXL",
@@ -463,8 +622,8 @@
     "G"
    ],
    "ativo": true,
-   "rank": 8,
-   "desconto": 45,
+   "rank": 184,
+   "desconto": 49,
    "pix": 329.0,
    "parcelas": [
     12,
@@ -472,98 +631,58 @@
    ],
    "marca": "Tommy Hilfiger",
    "categoria": "Camisa",
-   "modelo": "camisa-tommy-hilfiger-classic-regular-fit",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.07
-  },
-  {
-   "id": 79942,
-   "sku": "RALP0000001164",
-   "slug": "camiseta-basica-rl-verde-bandeira",
-   "link": "https://www.outlet360.com.br/produto/camiseta-basica-rl-verde-bandeira",
-   "nome": "Camiseta Básica RL Verde Bandeira",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/vnudkuur/file.jpeg",
-   "de": 379.0,
-   "por": 192.0,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL",
-    "XXXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXXL"
-   ],
-   "ativo": true,
-   "rank": 16,
-   "desconto": 49,
-   "pix": 182.4,
-   "parcelas": [
-    12,
-    16.0
-   ],
-   "marca": "Ralph Lauren",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-basica-rl-bandeira",
+   "modelo": "camisa-tommy-hilfiger-oxford-regular-fit",
    "n_tamanhos": 5,
    "kit": false,
    "origem": "maior_desconto",
-   "apelo": 0.94
+   "apelo": 0.57
   },
   {
-   "id": 65532,
-   "sku": "RALP0000001062",
-   "slug": "camisa-polo-rl-colored-cinza",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-rl-colored-cinza",
-   "nome": "Camisa Polo RL Colored Cinza",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/abqminde/camisa-polo-rl-colored-cinza-1.jpg",
-   "de": 309.9,
-   "por": 259.9,
+   "id": 90490,
+   "sku": "VOLD000000418",
+   "slug": "camisa-henley-versatiold-linho-azul-claro",
+   "link": "https://www.outlet360.com.br/produto/camisa-henley-versatiold-linho-azul-claro",
+   "nome": "Camisa VersatiOld Linho Gola Padre Azul Claro",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/oepchlsx/b7ea7f8b-6cda-4ca7-87df-b27fad141814.jpeg",
+   "de": 270.0,
+   "por": 139.0,
    "tamanhos": [
+    "P",
+    "M",
     "G",
     "GG",
-    "M",
-    "P",
     "XXL"
    ],
    "disponiveis": [
+    "P",
+    "M",
     "G",
     "GG",
-    "M",
-    "P",
     "XXL"
    ],
    "ativo": true,
-   "rank": 10,
-   "desconto": 16,
-   "pix": 246.9,
+   "rank": 490,
+   "desconto": 49,
+   "pix": 132.05,
    "parcelas": [
     12,
-    21.66
+    11.58
    ],
-   "marca": "Ralph Lauren",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-rl-colored",
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-linho-gola-padre",
    "n_tamanhos": 5,
    "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 0.7
+   "origem": "maior_desconto",
+   "apelo": 0.49
   },
   {
-   "id": 101095,
-   "sku": "ACOS000000847",
-   "slug": "camisa-acostamento-resort-manga-curta-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-acostamento-resort-manga-curta-branca",
-   "nome": "Camisa Acostamento Resort Manga Curta Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/snnadysj/file.jpeg",
+   "id": 101101,
+   "sku": "ACOS000000849",
+   "slug": "camisa-acostamento-resort-manga-curta-marrom",
+   "link": "https://www.outlet360.com.br/produto/camisa-acostamento-resort-manga-curta-marrom",
+   "nome": "Camisa Acostamento Resort Manga Curta Marrom",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pdgcqyvp/file.jpeg",
    "de": 580.0,
    "por": 309.0,
    "tamanhos": [
@@ -580,7 +699,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 18,
+   "rank": 724,
    "desconto": 47,
    "pix": 293.55,
    "parcelas": [
@@ -596,135 +715,14 @@
    "apelo": 0.47
   },
   {
-   "id": 88708,
-   "sku": "VOLD000000419",
-   "slug": "camisa-linho-versatold-slim-areia",
-   "link": "https://www.outlet360.com.br/produto/camisa-linho-versatold-slim-areia",
-   "nome": "Camisa Linho VersatiOld Custom Fit Manga Curta Areia",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/vhcsngtl/fd584c8b-e838-460f-b2c7-347a03a2a10f.jpeg",
-   "de": 219.0,
-   "por": 119.0,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 15,
-   "desconto": 46,
-   "pix": 113.05,
-   "parcelas": [
-    11,
-    10.82
-   ],
-   "marca": "",
-   "categoria": "Camisa",
-   "modelo": "camisa-linho-versatiold-custom-fit-manga-curta",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.46
-  },
-  {
-   "id": 67738,
-   "sku": "CLVK000000535",
-   "slug": "camiseta-calvin-klein-logo-lateral-khaki",
-   "link": "https://www.outlet360.com.br/produto/camiseta-calvin-klein-logo-lateral-khaki",
-   "nome": "Camiseta Calvin Klein Logo Lateral Khaki",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mnglshhq/file.jpeg",
-   "de": 272.0,
-   "por": 146.32,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 17,
-   "desconto": 46,
-   "pix": 139.0,
-   "parcelas": [
-    12,
-    12.19
-   ],
-   "marca": "Calvin Klein",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-calvin-klein-logo-lateral",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.46
-  },
-  {
-   "id": 40402,
-   "sku": "RALP000000661",
-   "slug": "calca-sarja-rl-whisky",
-   "link": "https://www.outlet360.com.br/produto/calca-sarja-rl-whisky",
-   "nome": "Calça Sarja Slim RL Whisky",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/xteojhwh/calca-sarja-rl-whisky-1.jpg",
-   "de": 470.0,
-   "por": 289.0,
-   "tamanhos": [
-    "48",
-    "46",
-    "44",
-    "42",
-    "40",
-    "38",
-    "50"
-   ],
-   "disponiveis": [
-    "48",
-    "46",
-    "44",
-    "42",
-    "40",
-    "38",
-    "50"
-   ],
-   "ativo": true,
-   "rank": 12,
-   "desconto": 39,
-   "pix": 274.55,
-   "parcelas": [
-    12,
-    24.08
-   ],
-   "marca": "Ralph Lauren",
-   "categoria": "Calça",
-   "modelo": "calca-sarja-slim-rl-whisky",
-   "n_tamanhos": 7,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.39
-  },
-  {
-   "id": 39735,
-   "sku": "RALP000000449",
-   "slug": "camisa-rl-classic-custom-fit-rosa",
-   "link": "https://www.outlet360.com.br/produto/camisa-rl-classic-custom-fit-rosa",
-   "nome": "Camisa RL Classic Custom Fit Rosa",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/cbgnfyuy/file.jpeg",
-   "de": 400.0,
-   "por": 249.0,
+   "id": 39442,
+   "sku": "TOMH00000062",
+   "slug": "camisa-tommy-hilfiger-classic-regular-fit-azul-marinho",
+   "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-classic-regular-fit-azul-marinho",
+   "nome": "Camisa Tommy Hilfiger Classic Regular Fit Azul Marinho",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pcqlyiyd/file.jpeg",
+   "de": 626.0,
+   "por": 346.32,
    "tamanhos": [
     "G",
     "GG",
@@ -741,7 +739,46 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 11,
+   "rank": 161,
+   "desconto": 45,
+   "pix": 329.0,
+   "parcelas": [
+    12,
+    28.86
+   ],
+   "marca": "Tommy Hilfiger",
+   "categoria": "Camisa",
+   "modelo": "camisa-tommy-hilfiger-classic-regular-fit",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.645
+  },
+  {
+   "id": 40238,
+   "sku": "RALP000000681",
+   "slug": "camisa-oxford-azul-royal",
+   "link": "https://www.outlet360.com.br/produto/camisa-oxford-azul-royal",
+   "nome": "Camisa RL Oxford Azul Royal",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/jiriguvj/file.jpeg",
+   "de": 400.0,
+   "por": 249.0,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 103,
    "desconto": 38,
    "pix": 236.55,
    "parcelas": [
@@ -750,67 +787,28 @@
    ],
    "marca": "Ralph Lauren",
    "categoria": "Camisa",
-   "modelo": "camisa-rl-classic-custom-fit",
-   "n_tamanhos": 5,
+   "modelo": "camisa-rl-oxford",
+   "n_tamanhos": 4,
    "kit": false,
    "origem": "maior_desconto",
-   "apelo": 0.74
-  },
-  {
-   "id": 39890,
-   "sku": "TOMH0000002",
-   "slug": "camisa-polo-tommy-hilfiger-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-tommy-hilfiger-branca",
-   "nome": "Camisa Polo Tommy Hilfiger Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/awnrheli/camisa-polo-tommy-hilfiger-branca-1.jpg",
-   "de": 400.0,
-   "por": 209.47,
-   "tamanhos": [
-    "XXXL",
-    "XXL",
-    "GG",
-    "P",
-    "M",
-    "G"
-   ],
-   "disponiveis": [
-    "XXL",
-    "GG",
-    "P",
-    "M",
-    "G"
-   ],
-   "ativo": true,
-   "rank": 31,
-   "desconto": 48,
-   "pix": 199.0,
-   "parcelas": [
-    12,
-    17.46
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-tommy-hilfiger",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.325
+   "apelo": 0.865
   }
  ],
  "reservas": [
-  "camiseta-rl-pima-colored-branca",
+  "camisa-tommy-hilfiger-oxford-regular-fit-branca",
+  "camiseta-rl-pima-colored-azul-marinho",
+  "calca-sarja-tommy-hilfiger-azul-indigo",
+  "camisa-polo-tommy-hilfiger-branca",
+  "camiseta-tommy-hilfiger-1985-azul-marinho",
+  "camisa-polo-aramis-basica-cinza",
+  "camiseta-lacoste-algodao-pima-vermelha",
+  "camisa-polo-aramis-3-frisos-branca",
   "camiseta-basica-rl-vermelha",
-  "camiseta-tommy-hilfiger-basica-cinza",
-  "camiseta-lacoste-algodao-pima-branca",
-  "camiseta-ax-minimalist-bege",
-  "camiseta-tommy-hilfiger-1985-branca",
-  "camisa-versatiold-linho-custom-fit-areia-henley",
-  "calca-sarja-rl-preta",
-  "calca-sarja-tommy-hilfiger-bege",
-  "camiseta-aramis-monocromatica-cinza",
-  "calca-sarja-tommy-hilfiger-whisky",
-  "camisa-oxford-azul-royal",
-  "shorts-sarja-rl-chumbo",
-  "camiseta-versatiold-pima-cotton-branca"
+  "calca-sarja-lacoste-azul-marinho",
+  "camiseta-tommy-hilfiger-basica-bege",
+  "camiseta-basica-rl-whisky",
+  "calca-sarja-rl-chumbo",
+  "camiseta-basica-rl-verde-bandeira",
+  "camisa-tommy-hilfiger-classic-regular-fit-preta"
  ]
 }
