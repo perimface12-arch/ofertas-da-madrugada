@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T11:40",
+ "atualizado": "2026-12-16T20:16",
  "produtos": [
   {
    "id": 76669,
@@ -421,7 +421,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 8,
+   "rank": 9,
    "desconto": 22,
    "pix": 115.9,
    "parcelas": [
@@ -502,7 +502,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 9,
+   "rank": 8,
    "desconto": 20,
    "pix": 418.0,
    "parcelas": [
