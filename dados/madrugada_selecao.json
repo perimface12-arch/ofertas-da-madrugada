@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T03:13",
+ "atualizado": "2026-12-17T05:39",
  "produtos": [
   {
    "id": 76941,
@@ -223,7 +223,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 20,
+   "rank": 19,
    "desconto": 56,
    "pix": 217.55,
    "parcelas": [
@@ -301,7 +301,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 19,
+   "rank": 20,
    "desconto": 52,
    "pix": 227.05,
    "parcelas": [
@@ -342,7 +342,7 @@
     "XXXL"
    ],
    "ativo": true,
-   "rank": 7,
+   "rank": 8,
    "desconto": 49,
    "pix": 182.4,
    "parcelas": [
@@ -422,7 +422,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 8,
+   "rank": 7,
    "desconto": 35,
    "pix": 160.55,
    "parcelas": [
@@ -545,7 +545,7 @@
     "XXXL"
    ],
    "ativo": true,
-   "rank": 17,
+   "rank": 16,
    "desconto": 49,
    "pix": 182.4,
    "parcelas": [
@@ -623,7 +623,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 12,
+   "rank": 13,
    "desconto": 48,
    "pix": 179.55,
    "parcelas": [
@@ -700,7 +700,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 16,
+   "rank": 17,
    "desconto": 46,
    "pix": 113.05,
    "parcelas": [
@@ -743,7 +743,7 @@
     "50"
    ],
    "ativo": true,
-   "rank": 13,
+   "rank": 12,
    "desconto": 39,
    "pix": 274.55,
    "parcelas": [
