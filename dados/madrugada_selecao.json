@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T17:13",
+ "atualizado": "2026-12-17T23:36",
  "produtos": [
   {
    "id": 76941,
@@ -404,8 +404,8 @@
    "link": "https://www.outlet360.com.br/produto/camiseta-tommy-hilfiger-basica-bege",
    "nome": "Camiseta Tommy Hilfiger Básica Bege",
    "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hpewmnsw/file.jpeg",
-   "de": 260.0,
-   "por": 169.0,
+   "de": 259.9,
+   "por": 199.9,
    "tamanhos": [
     "XXXL",
     "XXL",
@@ -423,11 +423,11 @@
    ],
    "ativo": true,
    "rank": 7,
-   "desconto": 35,
-   "pix": 160.55,
+   "desconto": 23,
+   "pix": 189.91,
    "parcelas": [
     12,
-    14.08
+    16.66
    ],
    "marca": "Tommy Hilfiger",
    "categoria": "Camiseta",
