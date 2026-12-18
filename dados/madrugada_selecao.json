@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T02:08",
+ "atualizado": "2026-12-18T05:14",
  "produtos": [
   {
    "id": 76669,
@@ -306,7 +306,7 @@
     "38"
    ],
    "ativo": true,
-   "rank": 11,
+   "rank": 8,
    "desconto": 53,
    "pix": 234.65,
    "parcelas": [
@@ -386,7 +386,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 15,
+   "rank": 16,
    "desconto": 53,
    "pix": 204.25,
    "parcelas": [
@@ -424,7 +424,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 8,
+   "rank": 9,
    "desconto": 20,
    "pix": 418.0,
    "parcelas": [
@@ -505,7 +505,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 9,
+   "rank": 11,
    "desconto": 38,
    "pix": 236.55,
    "parcelas": [
@@ -563,45 +563,6 @@
    "apelo": 0.51
   },
   {
-   "id": 39362,
-   "sku": "TOMH000000373",
-   "slug": "camisa-tommy-hilfiger-oxford-regular-azul-mescla",
-   "link": "https://www.outlet360.com.br/produto/camisa-tommy-hilfiger-oxford-regular-azul-mescla",
-   "nome": "Camisa Tommy Hilfiger Oxford Regular Azul Mescla",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/cohrbmky/file.jpeg",
-   "de": 675.0,
-   "por": 279.0,
-   "tamanhos": [
-    "XXL",
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "disponiveis": [
-    "XXL",
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "ativo": true,
-   "rank": 10,
-   "desconto": 59,
-   "pix": 265.05,
-   "parcelas": [
-    12,
-    23.25
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Camisa",
-   "modelo": "camisa-tommy-hilfiger-oxford-regular",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.09
-  },
-  {
    "id": 39581,
    "sku": "TOMH000000211",
    "slug": "camisa-tommy-hilfiger-oxford-regular-fit-azul-claro",
@@ -625,7 +586,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 16,
+   "rank": 15,
    "desconto": 49,
    "pix": 329.0,
    "parcelas": [
@@ -794,13 +755,52 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.46
+  },
+  {
+   "id": 39890,
+   "sku": "TOMH0000002",
+   "slug": "camisa-polo-tommy-hilfiger-branca",
+   "link": "https://www.outlet360.com.br/produto/camisa-polo-tommy-hilfiger-branca",
+   "nome": "Camisa Polo Tommy Hilfiger Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/awnrheli/camisa-polo-tommy-hilfiger-branca-1.jpg",
+   "de": 400.0,
+   "por": 209.47,
+   "tamanhos": [
+    "XXXL",
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "GG",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 23,
+   "desconto": 48,
+   "pix": 199.0,
+   "parcelas": [
+    12,
+    17.46
+   ],
+   "marca": "Tommy Hilfiger",
+   "categoria": "Polo",
+   "modelo": "camisa-polo-tommy-hilfiger",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.365
   }
  ],
  "reservas": [
   "camisa-tommy-hilfiger-oxford-regular-fit-branca",
   "camiseta-rl-pima-colored-azul-marinho",
   "calca-sarja-tommy-hilfiger-azul-indigo",
-  "camisa-polo-tommy-hilfiger-branca",
   "camiseta-tommy-hilfiger-1985-azul-marinho",
   "camisa-polo-aramis-basica-cinza",
   "camiseta-lacoste-algodao-pima-vermelha",
