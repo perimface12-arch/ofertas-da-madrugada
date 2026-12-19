@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T04:56",
+ "atualizado": "2026-12-19T10:45",
  "produtos": [
   {
    "id": 94957,
@@ -469,43 +469,6 @@
    "apelo": 0.45
   },
   {
-   "id": 99637,
-   "sku": "CLVK000000956",
-   "slug": "camisa-polo-calvin-klein-slim-patch-verde-militar",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-calvin-klein-slim-patch-verde-militar",
-   "nome": "Camisa Polo Calvin Klein Slim Patch Verde Militar",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pxqgvrlq/foto-90-de-344.jpg",
-   "de": 392.0,
-   "por": 299.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G"
-   ],
-   "ativo": true,
-   "rank": 10,
-   "desconto": 24,
-   "pix": 284.05,
-   "parcelas": [
-    12,
-    24.92
-   ],
-   "marca": "Calvin Klein",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-calvin-klein-slim-patch",
-   "n_tamanhos": 3,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.045
-  },
-  {
    "id": 88499,
    "sku": "JOHN000000412",
    "slug": "camiseta-john-john-bright-off-white",
@@ -770,10 +733,47 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.25
+  },
+  {
+   "id": 39453,
+   "sku": "VOLD000000226",
+   "slug": "camisa-versatiold-linho-custom-fit-areia-henley",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-linho-custom-fit-areia-henley",
+   "nome": "Camisa VersatiOld Linho Custom Fit Areia Henley",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/lgdrqhog/dsc_8751.jpg",
+   "de": 270.0,
+   "por": 119.0,
+   "tamanhos": [
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 20,
+   "desconto": 56,
+   "pix": 113.05,
+   "parcelas": [
+    11,
+    10.82
+   ],
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-linho-custom-fit-henley",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.46
   }
  ],
  "reservas": [
-  "camisa-versatiold-linho-custom-fit-areia-henley",
   "camiseta-acostamento-alfa-azul-marinho",
   "camiseta-replay-alto-relevo-preta",
   "calca-sarja-versatiold-slim-areia",
