@@ -1,52 +1,169 @@
 {
- "atualizado": "2026-12-20T20:34",
+ "atualizado": "2026-12-21T01:04",
  "produtos": [
   {
-   "id": 101656,
-   "sku": "ACOS000000858",
-   "slug": "camiseta-acostamento-alfa-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-acostamento-alfa-azul-marinho",
-   "nome": "Camiseta Acostamento Alfa Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/itlitoly/19419c67-111a-4939-a411-bde45c9c28e9.jpeg",
-   "de": 192.0,
-   "por": 114.74,
+   "id": 39453,
+   "sku": "VOLD000000226",
+   "slug": "camisa-versatiold-linho-custom-fit-areia-henley",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-linho-custom-fit-areia-henley",
+   "nome": "Camisa VersatiOld Linho Custom Fit Areia Henley",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/lgdrqhog/dsc_8751.jpg",
+   "de": 270.0,
+   "por": 119.0,
    "tamanhos": [
+    "XXL",
     "P",
     "M",
-    "G",
-    "GG"
+    "GG",
+    "G"
    ],
    "disponiveis": [
+    "XXL",
     "P",
     "M",
-    "G",
-    "GG"
+    "G"
    ],
    "ativo": true,
-   "rank": 9,
-   "desconto": 40,
-   "pix": 109.0,
+   "rank": 20,
+   "desconto": 56,
+   "pix": 113.05,
    "parcelas": [
     11,
-    10.43
+    10.82
    ],
-   "marca": "Acostamento",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-acostamento-alfa",
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-linho-custom-fit-henley",
    "n_tamanhos": 4,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.19
+   "apelo": 1.46
   },
   {
-   "id": 100170,
-   "sku": "RPLAY000000111",
-   "slug": "camiseta-replay-logo-gola-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-replay-logo-gola-azul-marinho",
-   "nome": "Camiseta Replay Logo Gola Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hqlnfcba/file.jpeg",
-   "de": 238.0,
-   "por": 146.32,
+   "id": 94957,
+   "sku": "VOLD000000747",
+   "slug": "camiseta-versatiold-flow-preta",
+   "link": "https://www.outlet360.com.br/produto/camiseta-versatiold-flow-preta",
+   "nome": "Camiseta Versatiold Flow Preta",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/okkbtqmi/file.jpeg",
+   "de": 179.9,
+   "por": 99.9,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "ativo": true,
+   "rank": 17,
+   "desconto": 44,
+   "pix": 94.91,
+   "parcelas": [
+    9,
+    11.1
+   ],
+   "marca": "",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-versatiold-flow",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.355
+  },
+  {
+   "id": 93368,
+   "sku": "LIVE00000024",
+   "slug": "camiseta-polo-live-basica-branca",
+   "link": "https://www.outlet360.com.br/produto/camiseta-polo-live-basica-branca",
+   "nome": "Camiseta Polo Live Básica Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/bkyemxqx/file.jpeg",
+   "de": 124.9,
+   "por": 69.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL",
+    "XXXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "XXL",
+    "XXXL"
+   ],
+   "ativo": true,
+   "rank": 19,
+   "desconto": 45,
+   "pix": 65.55,
+   "parcelas": [
+    6,
+    11.5
+   ],
+   "marca": "",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-polo-live-basica",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.355
+  },
+  {
+   "id": 39168,
+   "sku": "ARAM00000044",
+   "slug": "camiseta-aramis-basica-cinza",
+   "link": "https://www.outlet360.com.br/produto/camiseta-aramis-basica-cinza",
+   "nome": "Camiseta Aramis Básica Cinza",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/uukfehho/0ae307f1-4405-491b-8a13-9bcc078efa26.jpeg",
+   "de": 189.0,
+   "por": 119.0,
+   "tamanhos": [
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 8,
+   "desconto": 37,
+   "pix": 113.05,
+   "parcelas": [
+    11,
+    10.82
+   ],
+   "marca": "Aramis",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-aramis-basica",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.33
+  },
+  {
+   "id": 58372,
+   "sku": "VOLD000000253",
+   "slug": "camiseta-versatiold-pima-cotton-branca",
+   "link": "https://www.outlet360.com.br/produto/camiseta-versatiold-pima-cotton-branca",
+   "nome": "Camiseta Básica Versatiold Pima Cotton Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/zavkefre/file.jpeg",
+   "de": 157.0,
+   "por": 122.0,
    "tamanhos": [
     "P",
     "M",
@@ -62,28 +179,144 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 1,
-   "desconto": 39,
-   "pix": 139.0,
+   "rank": 9,
+   "desconto": 22,
+   "pix": 115.9,
    "parcelas": [
     12,
-    12.19
+    10.17
    ],
    "marca": "",
    "categoria": "Camiseta",
-   "modelo": "camiseta-replay-logo-gola",
+   "modelo": "camiseta-basica-versatiold-pima-cotton",
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.115
+   "apelo": 1.175
   },
   {
-   "id": 85457,
-   "sku": "VOLD000000396",
-   "slug": "calca-sarja-versatiold-slim-areia",
-   "link": "https://www.outlet360.com.br/produto/calca-sarja-versatiold-slim-areia",
-   "nome": "Calça Sarja VersatiOld Slim Areia",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/brixylfx/e1265447-1beb-4413-9b15-dc8219b315ed.jpeg",
+   "id": 101095,
+   "sku": "ACOS000000847",
+   "slug": "camisa-acostamento-resort-manga-curta-branca",
+   "link": "https://www.outlet360.com.br/produto/camisa-acostamento-resort-manga-curta-branca",
+   "nome": "Camisa Acostamento Resort Manga Curta Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/snnadysj/file.jpeg",
+   "de": 580.0,
+   "por": 309.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "ativo": true,
+   "rank": 173,
+   "desconto": 47,
+   "pix": 293.55,
+   "parcelas": [
+    12,
+    25.75
+   ],
+   "marca": "Acostamento",
+   "categoria": "Camisa",
+   "modelo": "camisa-acostamento-resort-manga-curta",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.605
+  },
+  {
+   "id": 97834,
+   "sku": "ARAM000000610",
+   "slug": "camiseta-aramis-monocromatica-cinza",
+   "link": "https://www.outlet360.com.br/produto/camiseta-aramis-monocromatica-cinza",
+   "nome": "Camiseta Aramis Monocromática Cinza",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/maugtwaw/file.jpeg",
+   "de": 219.9,
+   "por": 169.9,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 14,
+   "desconto": 23,
+   "pix": 161.41,
+   "parcelas": [
+    12,
+    14.16
+   ],
+   "marca": "Aramis",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-aramis-monocromatica",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.16
+  },
+  {
+   "id": 70720,
+   "sku": "RESV000000573",
+   "slug": "camiseta-reserva-algodao-pima-preta",
+   "link": "https://www.outlet360.com.br/produto/camiseta-reserva-algodao-pima-preta",
+   "nome": "Camiseta Reserva Algodão Pima",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ebtdcbfp/file.jpeg",
+   "de": 382.0,
+   "por": 209.47,
+   "tamanhos": [
+    "G",
+    "GG",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "disponiveis": [
+    "G",
+    "GG",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 9999,
+   "desconto": 45,
+   "pix": 199.0,
+   "parcelas": [
+    12,
+    17.46
+   ],
+   "marca": "Reserva",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-reserva-algodao-pima",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.45
+  },
+  {
+   "id": 85441,
+   "sku": "VOLD000000398",
+   "slug": "calca-sarja-versatiold-slim-khaki",
+   "link": "https://www.outlet360.com.br/produto/calca-sarja-versatiold-slim-khaki",
+   "nome": "Calça Sarja VersatiOld Slim Khaki",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/sbizwasu/89ed8f08-e720-4c04-9e56-908718afff60.jpeg",
    "de": 299.9,
    "por": 199.9,
    "tamanhos": [
@@ -105,7 +338,7 @@
     "50"
    ],
    "ativo": true,
-   "rank": 2,
+   "rank": 16,
    "desconto": 33,
    "pix": 189.91,
    "parcelas": [
@@ -118,17 +351,17 @@
    "n_tamanhos": 7,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.04
+   "apelo": 1.25
   },
   {
-   "id": 94325,
-   "sku": "JOHN000000470",
-   "slug": "camiseta-john-john-5-stars-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-john-john-5-stars-azul-marinho",
-   "nome": "Camiseta John John 5 Stars Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/rflstfgp/file.jpeg",
-   "de": 184.0,
-   "por": 114.74,
+   "id": 88499,
+   "sku": "JOHN000000412",
+   "slug": "camiseta-john-john-bright-off-white",
+   "link": "https://www.outlet360.com.br/produto/camiseta-john-john-bright-off-white",
+   "nome": "Camiseta John John Bright Off White",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/adxiktgq/file.jpeg",
+   "de": 298.0,
+   "por": 167.37,
    "tamanhos": [
     "P",
     "M",
@@ -139,33 +372,148 @@
    "disponiveis": [
     "P",
     "M",
-    "G"
+    "G",
+    "GG"
    ],
    "ativo": true,
-   "rank": 11,
-   "desconto": 38,
-   "pix": 109.0,
+   "rank": 9999,
+   "desconto": 44,
+   "pix": 159.0,
    "parcelas": [
-    11,
-    10.43
+    12,
+    13.95
    ],
    "marca": "John John",
    "categoria": "Camiseta",
-   "modelo": "camiseta-john-john-5-stars",
+   "modelo": "camiseta-john-john-bright",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.44
+  },
+  {
+   "id": 80701,
+   "sku": "VOLD000000600",
+   "slug": "camisa-versatiold-resort-manga-curta-linho-bege",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-resort-manga-curta-linho-bege",
+   "nome": "Camisa Versatiold Resort Manga Curta Linho Bege",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/nxujeggg/82f5d721-d4e3-4eab-9939-30123cf37a47.jpeg",
+   "de": 310.0,
+   "por": 247.0,
+   "tamanhos": [
+    "G",
+    "GG",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "disponiveis": [
+    "G",
+    "GG",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 44,
+   "desconto": 20,
+   "pix": 234.65,
+   "parcelas": [
+    12,
+    20.58
+   ],
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-resort-manga-curta-linho",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 0.98
+  },
+  {
+   "id": 83227,
+   "sku": "JOHN000000298",
+   "slug": "camiseta-john-john-minimal-keys-preta",
+   "link": "https://www.outlet360.com.br/produto/camiseta-john-john-minimal-keys-preta",
+   "nome": "Camiseta John John Minimal Keys Preta",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/xgrbbnjh/file.jpeg",
+   "de": 368.0,
+   "por": 209.47,
+   "tamanhos": [
+    "G",
+    "GG",
+    "M",
+    "P",
+    "XXL"
+   ],
+   "disponiveis": [
+    "G",
+    "GG",
+    "M",
+    "P"
+   ],
+   "ativo": true,
+   "rank": 9999,
+   "desconto": 43,
+   "pix": 199.0,
+   "parcelas": [
+    12,
+    17.46
+   ],
+   "marca": "John John",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-john-john-minimal-keys",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.43
+  },
+  {
+   "id": 88912,
+   "sku": "VOLD000000433",
+   "slug": "shorts-versatiold-texture-cotton-verde",
+   "link": "https://www.outlet360.com.br/produto/shorts-versatiold-texture-cotton-verde",
+   "nome": "Shorts VersatiOld Texture Cotton Verde",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mmiosjgl/shorts-versatiold-texture-cotton-verde-1.jpg",
+   "de": 165.0,
+   "por": 139.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 45,
+   "desconto": 16,
+   "pix": 132.05,
+   "parcelas": [
+    12,
+    11.58
+   ],
+   "marca": "",
+   "categoria": "Bermuda",
+   "modelo": "shorts-versatiold-texture-cotton",
    "n_tamanhos": 3,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 1.02
+   "apelo": 0.935
   },
   {
-   "id": 39033,
-   "sku": "VOLD000000296",
-   "slug": "camiseta-basica-versatiold-pima-cotton-wisky",
-   "link": "https://www.outlet360.com.br/produto/camiseta-basica-versatiold-pima-cotton-wisky",
-   "nome": "Camiseta Básica VersatiOld Pima Cotton Wisky",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/xornggpj/file.jpeg",
-   "de": 157.0,
-   "por": 122.0,
+   "id": 38328,
+   "sku": "CLVK000000187",
+   "slug": "jaqueta-calvin-klein-em-pu-preta",
+   "link": "https://www.outlet360.com.br/produto/jaqueta-calvin-klein-em-pu-preta",
+   "nome": "Jaqueta Calvin Klein em PU Preta",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/bufjonab/b9751dda-9f19-42a2-beb9-1fa5e7752ff3.jpeg",
+   "de": 2062.0,
+   "por": 1389.0,
    "tamanhos": [
     "XXL",
     "P",
@@ -174,74 +522,33 @@
     "G"
    ],
    "disponiveis": [
-    "XXL",
     "P",
     "M",
-    "GG",
     "G"
    ],
    "ativo": true,
-   "rank": 3,
-   "desconto": 22,
-   "pix": 115.9,
+   "rank": 9999,
+   "desconto": 33,
+   "pix": 1319.55,
    "parcelas": [
     12,
-    10.17
+    115.75
    ],
-   "marca": "",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-basica-versatiold-pima-cotton-wisky",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 0.975
-  },
-  {
-   "id": 91090,
-   "sku": "ARAM000000520",
-   "slug": "camisa-polo-aramis-basica-cinza",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-basica-cinza",
-   "nome": "Camisa Polo Aramis Básica Cinza",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/zuqzcqiz/b4297a18-3308-4758-8887-289d5307d514.jpeg",
-   "de": 526.0,
-   "por": 229.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 14,
-   "desconto": 56,
-   "pix": 217.55,
-   "parcelas": [
-    12,
-    19.08
-   ],
-   "marca": "Aramis",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-aramis-basica",
-   "n_tamanhos": 5,
+   "marca": "Calvin Klein",
+   "categoria": "Agasalho",
+   "modelo": "jaqueta-calvin-klein-em-pu",
+   "n_tamanhos": 3,
    "kit": false,
    "origem": "maior_desconto",
-   "apelo": 0.56
+   "apelo": 0.33
   },
   {
-   "id": 98782,
-   "sku": "VOLD000000761",
-   "slug": "camisa-versatiold-modal-regular-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-modal-regular-branca",
-   "nome": "Camisa Versatiold Modal Slim Fit Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/wrqymysh/file.jpeg",
+   "id": 98776,
+   "sku": "VOLD000000762",
+   "slug": "camisa-versatiold-modal-slim-fit-azul-marinho",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-modal-slim-fit-azul-marinho",
+   "nome": "Camisa Versatiold Modal Slim Fit Azul Marinho",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/osillhwd/file.jpeg",
    "de": 249.9,
    "por": 199.9,
    "tamanhos": [
@@ -259,7 +566,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 5,
+   "rank": 71,
    "desconto": 20,
    "pix": 189.91,
    "parcelas": [
@@ -272,17 +579,95 @@
    "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
-   "apelo": 0.9
+   "apelo": 0.845
   },
   {
-   "id": 88345,
-   "sku": "ARAM000000356",
-   "slug": "camisa-polo-aramis-3-frisos-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-3-frisos-branca",
-   "nome": "Camisa Polo Aramis 3 Frisos Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/fwpvsqbj/2fa228e5-cdc2-4681-8d18-dc0c47a0e31f.jpeg",
-   "de": 502.0,
-   "por": 239.0,
+   "id": 39903,
+   "sku": "RESV000000247",
+   "slug": "camisa-polo-reserva-off-white",
+   "link": "https://www.outlet360.com.br/produto/camisa-polo-reserva-off-white",
+   "nome": "Camisa Polo Reserva Off White",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/euxauivd/65cc8bf7-ab83-4f9a-89be-ec6e777a9375.jpeg",
+   "de": 319.0,
+   "por": 229.0,
+   "tamanhos": [
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 203,
+   "desconto": 28,
+   "pix": 217.55,
+   "parcelas": [
+    12,
+    19.08
+   ],
+   "marca": "Reserva",
+   "categoria": "Polo",
+   "modelo": "camisa-polo-reserva",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.28
+  },
+  {
+   "id": 95850,
+   "sku": "RESV000000937",
+   "slug": "jaqueta-reserva-downtown-verde",
+   "link": "https://www.outlet360.com.br/produto/jaqueta-reserva-downtown-verde",
+   "nome": "Jaqueta Reserva Downtown Verde",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/vnefpdai/c37ce180-a9e4-4e59-8412-934735fbee61.jpeg",
+   "de": 1054.0,
+   "por": 779.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 9999,
+   "desconto": 26,
+   "pix": 740.05,
+   "parcelas": [
+    12,
+    64.92
+   ],
+   "marca": "Reserva",
+   "categoria": "Agasalho",
+   "modelo": "jaqueta-reserva-downtown",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.26
+  },
+  {
+   "id": 71275,
+   "sku": "RESV000000554",
+   "slug": "camisa-reserva-linho-tinturado-rosa",
+   "link": "https://www.outlet360.com.br/produto/camisa-reserva-linho-tinturado-rosa",
+   "nome": "Camisa Reserva Linho Tinturado Rosa",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/jrgmweew/a9620d2f-7948-43a6-8210-72fb075f20c4.jpeg",
+   "de": 838.0,
+   "por": 629.0,
    "tamanhos": [
     "G",
     "GG",
@@ -294,148 +679,70 @@
     "G",
     "GG",
     "M",
-    "P",
-    "XXL"
+    "P"
    ],
    "ativo": true,
-   "rank": 17,
-   "desconto": 52,
-   "pix": 227.05,
+   "rank": 215,
+   "desconto": 25,
+   "pix": 597.55,
    "parcelas": [
     12,
-    19.92
+    52.42
+   ],
+   "marca": "Reserva",
+   "categoria": "Camisa",
+   "modelo": "camisa-reserva-linho-tinturado",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.25
+  },
+  {
+   "id": 99412,
+   "sku": "ARAM000000694",
+   "slug": "camisa-polo-aramis-textura-azul-marinho",
+   "link": "https://www.outlet360.com.br/produto/camisa-polo-aramis-textura-azul-marinho",
+   "nome": "Camisa Polo Aramis Textura Azul Marinho",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/xmyvdbmp/f4e0b98d-fda4-43a3-8118-9656c9865b29.jpeg",
+   "de": 637.0,
+   "por": 479.0,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "ativo": true,
+   "rank": 378,
+   "desconto": 25,
+   "pix": 455.05,
+   "parcelas": [
+    12,
+    39.92
    ],
    "marca": "Aramis",
    "categoria": "Polo",
-   "modelo": "camisa-polo-aramis-3-frisos",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.52
-  },
-  {
-   "id": 100912,
-   "sku": "ACOS000000934",
-   "slug": "camisa-polo-acostamento-basica-texture-marinho",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-acostamento-basica-texture-marinho",
-   "nome": "Camisa Polo Acostamento Básica Texture Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/vuvhsnnt/5240757a-d3ef-42f5-b50c-b1d222de3563.jpeg",
-   "de": 312.0,
-   "por": 249.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "ativo": true,
-   "rank": 16,
-   "desconto": 20,
-   "pix": 236.55,
-   "parcelas": [
-    12,
-    20.75
-   ],
-   "marca": "Acostamento",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-acostamento-basica-texture",
+   "modelo": "camisa-polo-aramis-textura",
    "n_tamanhos": 4,
    "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 0.855
-  },
-  {
-   "id": 90490,
-   "sku": "VOLD000000418",
-   "slug": "camisa-henley-versatiold-linho-azul-claro",
-   "link": "https://www.outlet360.com.br/produto/camisa-henley-versatiold-linho-azul-claro",
-   "nome": "Camisa VersatiOld Linho Gola Padre Azul Claro",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/oepchlsx/b7ea7f8b-6cda-4ca7-87df-b27fad141814.jpeg",
-   "de": 270.0,
-   "por": 139.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 13,
-   "desconto": 49,
-   "pix": 132.05,
-   "parcelas": [
-    12,
-    11.58
-   ],
-   "marca": "",
-   "categoria": "Camisa",
-   "modelo": "camisa-versatiold-linho-gola-padre",
-   "n_tamanhos": 5,
-   "kit": false,
    "origem": "maior_desconto",
-   "apelo": 0.49
+   "apelo": 0.25
   },
   {
-   "id": 83707,
-   "sku": "ACOS000000598",
-   "slug": "camiseta-acostamento-colors-verde-militar",
-   "link": "https://www.outlet360.com.br/produto/camiseta-acostamento-colors-verde-militar",
-   "nome": "Camiseta Acostamento Colors Verde Militar",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/yhuqoley/file.jpeg",
-   "de": 227.0,
-   "por": 135.79,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P"
-   ],
-   "ativo": true,
-   "rank": 6,
-   "desconto": 40,
-   "pix": 129.0,
-   "parcelas": [
-    12,
-    11.32
-   ],
-   "marca": "Acostamento",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-acostamento-colors",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.01
-  },
-  {
-   "id": 101101,
-   "sku": "ACOS000000849",
-   "slug": "camisa-acostamento-resort-manga-curta-marrom",
-   "link": "https://www.outlet360.com.br/produto/camisa-acostamento-resort-manga-curta-marrom",
-   "nome": "Camisa Acostamento Resort Manga Curta Marrom",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/pdgcqyvp/file.jpeg",
-   "de": 580.0,
-   "por": 309.0,
+   "id": 93724,
+   "sku": "CLVK000000672",
+   "slug": "jaqueta-calvin-klein-classica-khaki",
+   "link": "https://www.outlet360.com.br/produto/jaqueta-calvin-klein-classica-khaki",
+   "nome": "Jaqueta Calvin Klein Clássica Khaki",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/fypxzmkn/915300e0-047b-416b-8482-76839590fee8.webp",
+   "de": 1844.0,
+   "por": 1389.0,
    "tamanhos": [
     "P",
     "M",
@@ -448,351 +755,39 @@
     "M",
     "G",
     "GG"
-   ],
-   "ativo": true,
-   "rank": 10,
-   "desconto": 47,
-   "pix": 293.55,
-   "parcelas": [
-    12,
-    25.75
-   ],
-   "marca": "Acostamento",
-   "categoria": "Camisa",
-   "modelo": "camisa-acostamento-resort-manga-curta",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.47
-  },
-  {
-   "id": 81591,
-   "sku": "ACOS000000540",
-   "slug": "camiseta-acostamento-wolf-alto-relevo-branca",
-   "link": "https://www.outlet360.com.br/produto/camiseta-acostamento-wolf-alto-relevo-branca",
-   "nome": "Camiseta Acostamento Wolf Alto Relevo Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/julyupgj/file.jpeg",
-   "de": 192.0,
-   "por": 135.79,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 7,
-   "desconto": 29,
-   "pix": 129.0,
-   "parcelas": [
-    12,
-    11.32
-   ],
-   "marca": "Acostamento",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-acostamento-wolf-alto-relevo",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 0.895
-  },
-  {
-   "id": 67738,
-   "sku": "CLVK000000535",
-   "slug": "camiseta-calvin-klein-logo-lateral-khaki",
-   "link": "https://www.outlet360.com.br/produto/camiseta-calvin-klein-logo-lateral-khaki",
-   "nome": "Camiseta Calvin Klein Logo Lateral Khaki",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/mnglshhq/file.jpeg",
-   "de": 272.0,
-   "por": 146.32,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 12,
-   "desconto": 46,
-   "pix": 139.0,
-   "parcelas": [
-    12,
-    12.19
-   ],
-   "marca": "Calvin Klein",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-calvin-klein-logo-lateral",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.6
-  },
-  {
-   "id": 98746,
-   "sku": "VOLD000000767",
-   "slug": "camisa-versatiold-slim-fit-branca",
-   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-slim-fit-branca",
-   "nome": "Camisa Versatiold Slim Fit Branca",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/djhaqmmi/file.jpeg",
-   "de": 219.9,
-   "por": 149.9,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 4,
-   "desconto": 32,
-   "pix": 142.41,
-   "parcelas": [
-    12,
-    12.49
-   ],
-   "marca": "",
-   "categoria": "Camisa",
-   "modelo": "camisa-versatiold-slim-fit",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 0.89
-  },
-  {
-   "id": 93361,
-   "sku": "LIVE00000023",
-   "slug": "camiseta-polo-live-basica-off-white",
-   "link": "https://www.outlet360.com.br/produto/camiseta-polo-live-basica-off-white",
-   "nome": "Camiseta Polo Live Básica Off White",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/rgdwbkbe/file.jpeg",
-   "de": 124.9,
-   "por": 69.0,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL",
-    "XXXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL",
-    "XXXL"
-   ],
-   "ativo": true,
-   "rank": 8,
-   "desconto": 45,
-   "pix": 65.55,
-   "parcelas": [
-    6,
-    11.5
-   ],
-   "marca": "",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-polo-live-basica",
-   "n_tamanhos": 6,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.75
-  },
-  {
-   "id": 84928,
-   "sku": "VOLD000000406",
-   "slug": "camisa-linho-pienza-versatiold-rosa-claro",
-   "link": "https://www.outlet360.com.br/produto/camisa-linho-pienza-versatiold-rosa-claro",
-   "nome": "Camisa Linho Pienza VersatiOld Rosa Claro",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/snhrsicm/f37fa960-4008-489a-a6c0-3c80bd7d5726.jpeg",
-   "de": 287.0,
-   "por": 189.0,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 15,
-   "desconto": 34,
-   "pix": 179.55,
-   "parcelas": [
-    12,
-    15.75
-   ],
-   "marca": "",
-   "categoria": "Camisa",
-   "modelo": "camisa-linho-pienza-versatiold",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.34
-  },
-  {
-   "id": 38329,
-   "sku": "CLVK000000188",
-   "slug": "jaqueta-calvin-klein-em-pu-marrom",
-   "link": "https://www.outlet360.com.br/produto/jaqueta-calvin-klein-em-pu-marrom",
-   "nome": "Jaqueta Calvin Klein em PU Marrom",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/szvrntxp/89782a22-f164-4043-be4b-fbe738988928.jpeg",
-   "de": 2062.0,
-   "por": 1549.0,
-   "tamanhos": [
-    "XXL",
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "GG",
-    "G"
    ],
    "ativo": true,
    "rank": 9999,
    "desconto": 25,
-   "pix": 1471.55,
+   "pix": 1319.55,
    "parcelas": [
     12,
-    129.08
+    115.75
    ],
    "marca": "Calvin Klein",
    "categoria": "Agasalho",
-   "modelo": "jaqueta-calvin-klein-em-pu",
+   "modelo": "jaqueta-calvin-klein-classica",
    "n_tamanhos": 4,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.25
-  },
-  {
-   "id": 84301,
-   "sku": "ACOS000000585",
-   "slug": "camisa-sarja-acostamento-preta",
-   "link": "https://www.outlet360.com.br/produto/camisa-sarja-acostamento-preta",
-   "nome": "Camisa Sarja Acostamento Preta",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/krpoawvr/file.jpeg",
-   "de": 503.0,
-   "por": 379.0,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P"
-   ],
-   "ativo": true,
-   "rank": 9999,
-   "desconto": 25,
-   "pix": 360.05,
-   "parcelas": [
-    12,
-    31.58
-   ],
-   "marca": "Acostamento",
-   "categoria": "Camisa",
-   "modelo": "camisa-sarja-acostamento",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.25
-  },
-  {
-   "id": 87191,
-   "sku": "CLVK000000906",
-   "slug": "camisa-polo-calvin-klein-henley-friso-bege",
-   "link": "https://www.outlet360.com.br/produto/camisa-polo-calvin-klein-henley-friso-bege",
-   "nome": "Camisa Polo Friso Calvin Klein Slim Bege",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/ejzaknet/camisa-polo-calvin-klein-henley-friso-bege-1.jpg",
-   "de": 369.9,
-   "por": 279.0,
-   "tamanhos": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "disponiveis": [
-    "G",
-    "GG",
-    "M",
-    "P",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 9999,
-   "desconto": 25,
-   "pix": 265.05,
-   "parcelas": [
-    12,
-    23.25
-   ],
-   "marca": "Calvin Klein",
-   "categoria": "Polo",
-   "modelo": "camisa-polo-friso-calvin-klein-slim",
-   "n_tamanhos": 5,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.25
   }
  ],
  "reservas": [
-  "camisa-versatiold-linho-custom-fit-areia-henley",
-  "camiseta-versatiold-flow-preta",
-  "camiseta-aramis-basica-cinza",
-  "camiseta-polo-live-basica-branca",
-  "camiseta-versatiold-pima-cotton-branca",
-  "camisa-acostamento-resort-manga-curta-branca",
-  "camiseta-aramis-monocromatica-cinza",
-  "camiseta-reserva-algodao-pima-preta",
-  "calca-sarja-versatiold-slim-khaki",
-  "camiseta-john-john-bright-off-white",
-  "camisa-versatiold-resort-manga-curta-linho-bege",
-  "camiseta-john-john-minimal-keys-preta",
-  "shorts-versatiold-texture-cotton-verde",
-  "jaqueta-calvin-klein-em-pu-preta",
-  "camisa-versatiold-modal-slim-fit-marrom"
+  "camiseta-replay-logo-gola-azul-marinho",
+  "calca-sarja-versatiold-slim-areia",
+  "camisa-versatiold-slim-fit-branca",
+  "camiseta-acostamento-colors-verde-militar",
+  "camiseta-basica-versatiold-pima-cotton-wisky",
+  "camisa-polo-aramis-basica-cinza",
+  "camisa-versatiold-modal-regular-branca",
+  "camisa-polo-aramis-3-frisos-branca",
+  "camisa-linho-pienza-versatiold-branca",
+  "camisa-henley-versatiold-linho-azul-claro",
+  "camiseta-acostamento-wolf-alto-relevo-branca",
+  "camisa-acostamento-resort-manga-curta-marrom",
+  "camiseta-polo-live-basica-off-white",
+  "camiseta-calvin-klein-logo-lateral-khaki",
+  "camiseta-acostamento-alfa-azul-marinho"
  ]
 }
