@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T14:55",
+ "atualizado": "2026-12-21T20:24",
  "produtos": [
   {
    "id": 39453,
@@ -116,44 +116,6 @@
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.355
-  },
-  {
-   "id": 39168,
-   "sku": "ARAM00000044",
-   "slug": "camiseta-aramis-basica-cinza",
-   "link": "https://www.outlet360.com.br/produto/camiseta-aramis-basica-cinza",
-   "nome": "Camiseta Aramis Básica Cinza",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/uukfehho/0ae307f1-4405-491b-8a13-9bcc078efa26.jpeg",
-   "de": 189.0,
-   "por": 119.0,
-   "tamanhos": [
-    "XXL",
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "GG",
-    "G"
-   ],
-   "ativo": true,
-   "rank": 1,
-   "desconto": 37,
-   "pix": 113.05,
-   "parcelas": [
-    11,
-    10.82
-   ],
-   "marca": "Aramis",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-aramis-basica",
-   "n_tamanhos": 4,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.33
   },
   {
    "id": 58372,
@@ -771,12 +733,50 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.25
+  },
+  {
+   "id": 98746,
+   "sku": "VOLD000000767",
+   "slug": "camisa-versatiold-slim-fit-branca",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-slim-fit-branca",
+   "nome": "Camisa Versatiold Slim Fit Branca",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/djhaqmmi/file.jpeg",
+   "de": 219.9,
+   "por": 149.9,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "ativo": true,
+   "rank": 25,
+   "desconto": 32,
+   "pix": 142.41,
+   "parcelas": [
+    12,
+    12.49
+   ],
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-slim-fit",
+   "n_tamanhos": 5,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.195
   }
  ],
  "reservas": [
   "camiseta-replay-logo-gola-azul-marinho",
   "calca-sarja-versatiold-slim-areia",
-  "camisa-versatiold-slim-fit-branca",
   "camiseta-acostamento-colors-verde-militar",
   "camiseta-basica-versatiold-pima-cotton-wisky",
   "camisa-polo-aramis-basica-cinza",
