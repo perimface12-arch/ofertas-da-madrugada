@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T17:57",
+ "atualizado": "2026-12-23T00:30",
  "produtos": [
   {
    "id": 98575,
@@ -120,45 +120,6 @@
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.115
-  },
-  {
-   "id": 100170,
-   "sku": "RPLAY000000111",
-   "slug": "camiseta-replay-logo-gola-azul-marinho",
-   "link": "https://www.outlet360.com.br/produto/camiseta-replay-logo-gola-azul-marinho",
-   "nome": "Camiseta Replay Logo Gola Azul Marinho",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/hqlnfcba/file.jpeg",
-   "de": 238.0,
-   "por": 146.32,
-   "tamanhos": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "disponiveis": [
-    "P",
-    "M",
-    "G",
-    "GG",
-    "XXL"
-   ],
-   "ativo": true,
-   "rank": 4,
-   "desconto": 39,
-   "pix": 139.0,
-   "parcelas": [
-    12,
-    12.19
-   ],
-   "marca": "",
-   "categoria": "Camiseta",
-   "modelo": "camiseta-replay-logo-gola",
-   "n_tamanhos": 5,
-   "kit": false,
-   "origem": "mais_vendido",
-   "apelo": 1.06
   },
   {
    "id": 98782,
@@ -784,10 +745,47 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.25
+  },
+  {
+   "id": 94957,
+   "sku": "VOLD000000747",
+   "slug": "camiseta-versatiold-flow-preta",
+   "link": "https://www.outlet360.com.br/produto/camiseta-versatiold-flow-preta",
+   "nome": "Camiseta Versatiold Flow Preta",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/okkbtqmi/file.jpeg",
+   "de": 179.9,
+   "por": 99.9,
+   "tamanhos": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XXL"
+   ],
+   "disponiveis": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "ativo": true,
+   "rank": 44,
+   "desconto": 44,
+   "pix": 94.91,
+   "parcelas": [
+    9,
+    11.1
+   ],
+   "marca": "",
+   "categoria": "Camiseta",
+   "modelo": "camiseta-versatiold-flow",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "mais_vendido",
+   "apelo": 1.22
   }
  ],
  "reservas": [
-  "camiseta-versatiold-flow-preta",
   "camiseta-polo-live-basica-branca",
   "calca-sarja-versatiold-slim-khaki",
   "camisa-versatiold-slim-fit-branca",
