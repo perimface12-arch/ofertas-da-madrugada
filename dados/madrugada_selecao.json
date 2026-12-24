@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T03:10",
+ "atualizado": "2026-12-24T05:54",
  "produtos": [
   {
    "id": 94957,
@@ -101,7 +101,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 10,
+   "rank": 9,
    "desconto": 59,
    "pix": 265.05,
    "parcelas": [
@@ -262,7 +262,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 4,
+   "rank": 5,
    "desconto": 45,
    "pix": 329.0,
    "parcelas": [
@@ -340,7 +340,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 5,
+   "rank": 6,
    "desconto": 32,
    "pix": 142.41,
    "parcelas": [
@@ -419,7 +419,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 6,
+   "rank": 4,
    "desconto": 20,
    "pix": 234.65,
    "parcelas": [
@@ -503,7 +503,7 @@
     "50"
    ],
    "ativo": true,
-   "rank": 8,
+   "rank": 11,
    "desconto": 33,
    "pix": 189.91,
    "parcelas": [
@@ -579,7 +579,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 9,
+   "rank": 8,
    "desconto": 16,
    "pix": 132.05,
    "parcelas": [
@@ -729,11 +729,10 @@
    "disponiveis": [
     "G",
     "M",
-    "P",
-    "XXL"
+    "P"
    ],
    "ativo": true,
-   "rank": 11,
+   "rank": 10,
    "desconto": 46,
    "pix": 139.0,
    "parcelas": [
@@ -743,7 +742,7 @@
    "marca": "Calvin Klein",
    "categoria": "Camiseta",
    "modelo": "camiseta-calvin-klein-logo-lateral",
-   "n_tamanhos": 4,
+   "n_tamanhos": 3,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.97
