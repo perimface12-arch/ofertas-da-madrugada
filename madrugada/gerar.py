@@ -116,7 +116,8 @@ def selecionar(produtos, cfg, hist, evitar=frozenset()):
     total = len(produtos) or 1
 
     def ok(p, desc_min):
-        return (p.get("por") and p.get("imagem") and not p["kit"] and p["slug"] not in recentes and p["slug"] not in evitar
+        # marca fora da seleção
+        return (p["marca"] != "Ralph Lauren" and p.get("por") and p.get("imagem") and not p["kit"] and p["slug"] not in recentes and p["slug"] not in evitar
                 and p["n_tamanhos"] >= M["tamanhos_minimos"] and p["desconto"] >= desc_min)
 
     escolhidos, modelos, por_marca, por_cat = [], set(), {}, {}
