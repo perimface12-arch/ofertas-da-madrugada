@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T03:00",
+ "atualizado": "2026-12-25T05:45",
  "produtos": [
   {
    "id": 39576,
@@ -25,7 +25,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 1,
+   "rank": 2,
    "desconto": 63,
    "pix": 236.55,
    "parcelas": [
@@ -145,7 +145,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 2,
+   "rank": 1,
    "desconto": 27,
    "pix": 189.91,
    "parcelas": [
@@ -223,7 +223,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 11,
+   "rank": 12,
    "desconto": 56,
    "pix": 113.05,
    "parcelas": [
@@ -459,7 +459,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 12,
+   "rank": 11,
    "desconto": 44,
    "pix": 94.91,
    "parcelas": [
