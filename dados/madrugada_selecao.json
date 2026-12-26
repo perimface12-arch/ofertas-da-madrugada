@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T12:50",
+ "atualizado": "2026-12-26T16:50",
  "produtos": [
   {
    "id": 94957,
@@ -685,8 +685,7 @@
    "disponiveis": [
     "P",
     "M",
-    "G",
-    "GG"
+    "G"
    ],
    "ativo": true,
    "rank": 17,
@@ -699,7 +698,7 @@
    "marca": "Acostamento",
    "categoria": "Camisa",
    "modelo": "camisa-acostamento-resort-manga-curta",
-   "n_tamanhos": 4,
+   "n_tamanhos": 3,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.47
