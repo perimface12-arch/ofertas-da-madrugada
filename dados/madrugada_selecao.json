@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T02:08",
+ "atualizado": "2026-12-26T02:55",
  "produtos": [
   {
    "id": 94957,
@@ -24,7 +24,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 31,
+   "rank": 3,
    "desconto": 44,
    "pix": 94.91,
    "parcelas": [
@@ -63,7 +63,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 69,
+   "rank": 9,
    "desconto": 59,
    "pix": 265.05,
    "parcelas": [
@@ -105,7 +105,7 @@
     "38"
    ],
    "ativo": true,
-   "rank": 61,
+   "rank": 8,
    "desconto": 53,
    "pix": 234.65,
    "parcelas": [
@@ -143,7 +143,7 @@
     "P"
    ],
    "ativo": true,
-   "rank": 10,
+   "rank": 1,
    "desconto": 27,
    "pix": 189.91,
    "parcelas": [
@@ -183,7 +183,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 24,
+   "rank": 2,
    "desconto": 23,
    "pix": 189.91,
    "parcelas": [
@@ -222,7 +222,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 318,
+   "rank": 16,
    "desconto": 56,
    "pix": 217.55,
    "parcelas": [
@@ -262,7 +262,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 53,
+   "rank": 4,
    "desconto": 45,
    "pix": 329.0,
    "parcelas": [
@@ -301,7 +301,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 483,
+   "rank": 19,
    "desconto": 52,
    "pix": 227.05,
    "parcelas": [
@@ -340,7 +340,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 54,
+   "rank": 5,
    "desconto": 32,
    "pix": 142.41,
    "parcelas": [
@@ -381,7 +381,7 @@
     "46"
    ],
    "ativo": true,
-   "rank": 478,
+   "rank": 18,
    "desconto": 51,
    "pix": 399.0,
    "parcelas": [
@@ -418,7 +418,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 57,
+   "rank": 6,
    "desconto": 16,
    "pix": 132.05,
    "parcelas": [
@@ -459,7 +459,7 @@
     "48"
    ],
    "ativo": true,
-   "rank": 527,
+   "rank": 20,
    "desconto": 51,
    "pix": 399.0,
    "parcelas": [
@@ -497,7 +497,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 60,
+   "rank": 7,
    "desconto": 20,
    "pix": 234.65,
    "parcelas": [
@@ -536,7 +536,7 @@
     "G"
    ],
    "ativo": true,
-   "rank": 201,
+   "rank": 14,
    "desconto": 49,
    "pix": 329.0,
    "parcelas": [
@@ -573,7 +573,7 @@
     "P"
    ],
    "ativo": true,
-   "rank": 71,
+   "rank": 10,
    "desconto": 46,
    "pix": 139.0,
    "parcelas": [
@@ -612,7 +612,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 245,
+   "rank": 15,
    "desconto": 49,
    "pix": 132.05,
    "parcelas": [
@@ -651,7 +651,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 119,
+   "rank": 11,
    "desconto": 48,
    "pix": 179.55,
    "parcelas": [
@@ -689,7 +689,7 @@
     "GG"
    ],
    "ativo": true,
-   "rank": 333,
+   "rank": 17,
    "desconto": 47,
    "pix": 293.55,
    "parcelas": [
@@ -728,7 +728,7 @@
     "XXL"
    ],
    "ativo": true,
-   "rank": 162,
+   "rank": 12,
    "desconto": 46,
    "pix": 113.05,
    "parcelas": [
@@ -769,7 +769,7 @@
     "XXXL"
    ],
    "ativo": true,
-   "rank": 181,
+   "rank": 13,
    "desconto": 45,
    "pix": 65.55,
    "parcelas": [
