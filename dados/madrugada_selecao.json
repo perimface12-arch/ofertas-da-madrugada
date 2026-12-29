@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T06:56",
+ "atualizado": "2026-12-29T15:43",
  "produtos": [
   {
    "id": 39576,
@@ -59,6 +59,7 @@
     "50"
    ],
    "disponiveis": [
+    "38",
     "40",
     "42",
     "44",
@@ -76,7 +77,7 @@
    "marca": "Tommy Hilfiger",
    "categoria": "Calça",
    "modelo": "calca-sarja-tommy-hilfiger",
-   "n_tamanhos": 5,
+   "n_tamanhos": 6,
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.445
@@ -137,6 +138,7 @@
     "G"
    ],
    "disponiveis": [
+    "XXL",
     "GG",
     "P",
     "M",
@@ -153,7 +155,7 @@
    "marca": "Tommy Hilfiger",
    "categoria": "Camiseta",
    "modelo": "camiseta-tommy-hilfiger-1985",
-   "n_tamanhos": 4,
+   "n_tamanhos": 5,
    "kit": false,
    "origem": "mais_vendido",
    "apelo": 1.245
