@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T05:59",
+ "atualizado": "2026-12-30T14:03",
  "produtos": [
   {
    "id": 94957,
@@ -619,8 +619,7 @@
     "P",
     "M",
     "G",
-    "GG",
-    "XXL"
+    "GG"
    ],
    "ativo": true,
    "rank": 15,
@@ -633,7 +632,7 @@
    "marca": "",
    "categoria": "Camisa",
    "modelo": "camisa-versatiold-linho-gola-padre",
-   "n_tamanhos": 5,
+   "n_tamanhos": 4,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.49
