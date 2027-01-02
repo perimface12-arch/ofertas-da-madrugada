@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T18:51",
+ "atualizado": "2027-01-02T01:16",
  "produtos": [
   {
    "id": 39362,
@@ -117,47 +117,6 @@
    "categoria": "Calça",
    "modelo": "calca-sarja-tommy-hilfiger",
    "n_tamanhos": 6,
-   "kit": false,
-   "origem": "maior_desconto",
-   "apelo": 0.53
-  },
-  {
-   "id": 93905,
-   "sku": "TOMH000000910",
-   "slug": "calca-sarja-tommy-hilfiger-whisky",
-   "link": "https://www.outlet360.com.br/produto/calca-sarja-tommy-hilfiger-whisky",
-   "nome": "Calça Sarja Tommy Hilfiger Whisky",
-   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/uybgnjrz/4e863277-fd62-4e56-830a-b2660563cc88.jpeg",
-   "de": 520.0,
-   "por": 247.0,
-   "tamanhos": [
-    "38",
-    "40",
-    "42",
-    "44",
-    "46",
-    "48",
-    "50"
-   ],
-   "disponiveis": [
-    "38",
-    "40",
-    "42",
-    "44",
-    "46"
-   ],
-   "ativo": true,
-   "rank": 9999,
-   "desconto": 53,
-   "pix": 234.65,
-   "parcelas": [
-    12,
-    20.58
-   ],
-   "marca": "Tommy Hilfiger",
-   "categoria": "Calça",
-   "modelo": "calca-sarja-tommy-hilfiger-whisky",
-   "n_tamanhos": 5,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.53
@@ -573,7 +532,6 @@
     "P",
     "M",
     "G",
-    "GG",
     "XXL",
     "XXXL"
    ],
@@ -588,7 +546,7 @@
    "marca": "",
    "categoria": "Camiseta",
    "modelo": "camiseta-polo-live-basica",
-   "n_tamanhos": 6,
+   "n_tamanhos": 5,
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.45
@@ -781,11 +739,48 @@
    "kit": false,
    "origem": "maior_desconto",
    "apelo": 0.41
+  },
+  {
+   "id": 39453,
+   "sku": "VOLD000000226",
+   "slug": "camisa-versatiold-linho-custom-fit-areia-henley",
+   "link": "https://www.outlet360.com.br/produto/camisa-versatiold-linho-custom-fit-areia-henley",
+   "nome": "Camisa VersatiOld Linho Custom Fit Areia Henley",
+   "imagem": "https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/outlet360/media/uploads/produtos/foto/lgdrqhog/dsc_8751.jpg",
+   "de": 270.0,
+   "por": 119.0,
+   "tamanhos": [
+    "XXL",
+    "P",
+    "M",
+    "GG",
+    "G"
+   ],
+   "disponiveis": [
+    "XXL",
+    "P",
+    "M",
+    "G"
+   ],
+   "ativo": true,
+   "rank": 9999,
+   "desconto": 56,
+   "pix": 113.05,
+   "parcelas": [
+    11,
+    10.82
+   ],
+   "marca": "",
+   "categoria": "Camisa",
+   "modelo": "camisa-versatiold-linho-custom-fit-henley",
+   "n_tamanhos": 4,
+   "kit": false,
+   "origem": "maior_desconto",
+   "apelo": 0.56
   }
  ],
  "reservas": [
   "camisa-tommy-hilfiger-oxford-regular-fit-branca",
-  "camisa-versatiold-linho-custom-fit-areia-henley",
   "calca-sarja-tommy-hilfiger-azul-indigo",
   "camisa-acostamento-resort-manga-curta-branca",
   "camisa-tommy-hilfiger-classic-regular-fit-preta",
